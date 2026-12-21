@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "xiangxiang-encyclopedia": "/Users/bytedance/aiops/work/gh/xiangxiang-encyclopedia"
+  },
+  "files": [
+    "docs-site/overrides/assets/stylesheets/xx-reader.css"
+  ]
+}

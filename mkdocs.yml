@@ -1,0 +1,72 @@
+# Online edition of book/, published to GitHub Pages by .github/workflows/pages.yml.
+site_name: 想想的世界地图与中国游历馆
+site_url: https://zyaochen.github.io/xiangxiang-atlas/
+site_description: 献给想想妈妈和想想的 3–6 岁世界地图游历馆：中国 34 省 + 七大洲 48 国 82 张开放许可实拍地标 · 点亮家庭旅行足迹 · 地球昼夜小钟 · 世界你好发音 · 离线「想想的世界地图」PWA 游乐场与 A4 环球护照打印。
+repo_url: https://github.com/zyaochen/xiangxiang-atlas
+repo_name: zyaochen/xiangxiang-atlas
+edit_uri: blob/main/book/
+docs_dir: book
+site_dir: site
+copyright: 献给想想和妈妈 · <a href="https://github.com/zyaochen/xiangxiang-atlas">xiangxiang-atlas</a> · <a href="https://zyaochen.github.io/xiangxiang-encyclopedia/">姐妹馆：想想的自然博物馆</a> · MIT
+
+theme:
+  name: material
+  custom_dir: docs-site/overrides
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.sections
+    - navigation.path
+    - navigation.footer
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - content.action.view
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: 切换到夜间模式 }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: 切换到暖纸模式 }
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang: en
+      separator: '[\s​\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])|(?<=[㐀-鿿])|(?=[㐀-鿿])'
+
+hooks:
+  - docs-site/hooks.py
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - footnotes
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+extra:
+  repo_prefix: "book"
+  nav_stages:
+    指南与地球课: 零、家庭环球启蒙指南与地球课（ATLS-01 · 11）
+    中国 34 省游历: 一、走遍中国 34 省（ATLS-02 ~ 05 · 34 省）
+    七大洲世界奇观: 二、飞跃七大洲 48 国（ATLS-06 ~ 10 · 48 国）
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/zyaochen/xiangxiang-atlas

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="想想的世界地图游历馆图标">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B84C2"/>
+      <stop offset="100%" stop-color="#144E78"/>
+    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F6EFE0"/>
+    </radialGradient>
+    <radialGradient id="globe" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="42%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FDE2C8"/>
+    </radialGradient>
+    <clipPath id="badgeClip">
+      <circle cx="256" cy="256" r="204"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+  <circle cx="76" cy="76" r="56" fill="#7DD3FC" opacity="0.22"/>
+  <circle cx="442" cy="442" r="68" fill="#FDE68A" opacity="0.18"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#FDE68A" stroke-width="5" stroke-dasharray="14,10" opacity="0.78"/>
+  <circle cx="256" cy="256" r="204" fill="url(#paper)" stroke="#D9CEB6" stroke-width="4"/>
+  <g clip-path="url(#badgeClip)">
+    <rect x="44" y="44" width="424" height="270" fill="#EFF6FF" opacity="0.88"/>
+    <!-- Little red paper plane arc -->
+    <path d="M96,172 Q210,82 364,132" fill="none" stroke="#1D6FA5" stroke-width="3.5" stroke-dasharray="9,8" opacity="0.7"/>
+    <polygon points="384,138 350,122 356,144" fill="#F97316" stroke="#9A3412" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Cute watercolor earth globe at bottom -->
+    <circle cx="256" cy="408" r="146" fill="url(#globe)" stroke="#0369A1" stroke-width="5"/>
+    <path d="M168,358 Q210,330 256,350 Q296,368 278,412 Q240,428 190,410 Z" fill="#86EFAC" stroke="#15803D" stroke-width="3.5"/>
+    <path d="M306,334 Q352,328 380,368 Q358,402 322,386 Z" fill="#86EFAC" stroke="#15803D" stroke-width="3.5"/>
+    <!-- Cute Q-version Xiangxiang holding a little compass -->
+    <g transform="translate(242,350) scale(2.65)">
+      <ellipse cx="0" cy="-64" rx="24" ry="22" fill="#3B2F2F"/>
+      <path d="M-19,-44 Q0,-48 19,-44 L31,-4 Q0,3 -31,-4 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M-13,-43 L13,-43 L18,-17 Q0,-13 -18,-17 Z" fill="#E0F2FE"/>
+      <circle cx="0" cy="-26" r="4.5" fill="#FDE047" stroke="#B45309" stroke-width="1.2"/>
+      <path d="M-18,-37 Q-30,-29 -26,-19" fill="none" stroke="#FDBA74" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M18,-37 Q28,-40 31,-46" fill="none" stroke="#FDBA74" stroke-width="6.5" stroke-linecap="round"/>
+      <circle cx="-21" cy="-82" r="10.5" fill="#3B2F2F"/>
+      <circle cx="21" cy="-82" r="10.5" fill="#3B2F2F"/>
+      <circle cx="-18" cy="-73" r="4.2" fill="#38BDF8" stroke="#0369A1" stroke-width="1.2"/>
+      <circle cx="18" cy="-73" r="4.2" fill="#38BDF8" stroke="#0369A1" stroke-width="1.2"/>
+      <circle cx="0" cy="-65" r="22" fill="url(#skin)" stroke="#9A3412" stroke-width="2"/>
+      <path d="M-21,-70 Q-12,-90 0,-88 Q13,-90 21,-70 Q10,-77 0,-72 Q-10,-77 -21,-70 Z" fill="#3B2F2F"/>
+      <circle cx="-7.5" cy="-64" r="3.2" fill="#2B2D42"/><circle cx="-8.5" cy="-65.2" r="1.2" fill="#FFFFFF"/>
+      <circle cx="7.5" cy="-64" r="3.2" fill="#2B2D42"/><circle cx="6.5" cy="-65.2" r="1.2" fill="#FFFFFF"/>
+      <ellipse cx="-12.5" cy="-59" rx="4.2" ry="2.4" fill="#FDA4AF" opacity="0.72"/>
+      <ellipse cx="12.5" cy="-59" rx="4.2" ry="2.4" fill="#FDA4AF" opacity="0.72"/>
+      <path d="M-5,-58 Q0,-52.5 5,-58" fill="none" stroke="#BE185D" stroke-width="1.9" stroke-linecap="round"/>
+      <!-- Little brass compass -->
+      <circle cx="42" cy="-58" r="13" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/>
+      <polygon points="42,-67 45,-58 42,-49 39,-58" fill="#DC2626"/>
+      <circle cx="42" cy="-58" r="2" fill="#78350F"/>
+    </g>
+  </g>
+</svg>

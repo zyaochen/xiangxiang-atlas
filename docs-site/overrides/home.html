@@ -1,0 +1,56 @@
+{# Homepage hero for 想想的世界地图与中国游历馆. #}
+{% extends "base.html" %}
+
+{% block content %}
+  <div class="pg-hero-wrap">
+    <a class="pg-hero" href="{{ 'playground/' | url }}">
+      <div class="pg-hero-tape" aria-hidden="true"></div>
+      <div class="pg-hero-grid">
+        <div class="pg-anim">
+          <div class="pg-anim-bar">
+            <span>🌍 想想的环球脚印 · LIVE</span>
+            <span class="pg-anim-live"><span class="pg-live-dot"></span> 足迹旅行中</span>
+          </div>
+          <svg class="pg-svg" viewBox="0 0 460 250" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="pg-hero-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#E0F2FE" /><stop offset="100%" stop-color="#FDFFFE" />
+              </linearGradient>
+              <linearGradient id="pg-hero-globe" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#7DD3FC" /><stop offset="100%" stop-color="#0284C7" />
+              </linearGradient>
+            </defs>
+            <rect x="10" y="10" width="440" height="230" rx="18" fill="url(#pg-hero-sky)" stroke="#BAE6FD" stroke-width="2" />
+            <path d="M60,120 Q160,60 300,88" fill="none" stroke="#1D6FA5" stroke-width="3" stroke-dasharray="9,8" opacity="0.75" />
+            <polygon points="330,98 296,80 303,104" fill="#F97316" stroke="#9A3412" stroke-width="2" stroke-linejoin="round" />
+            <g class="pg-float">
+              <circle cx="0" cy="0" r="88" fill="url(#pg-hero-globe)" stroke="#0369A1" stroke-width="3.5" />
+              <path d="M-48,-34 Q-12,-52 26,-34 Q54,-18 30,20 Q-6,44 -48,14 Z" fill="#86EFAC" stroke="#15803D" stroke-width="2.4" />
+              <path d="M30,-50 Q70,-44 82,-8 Q56,22 24,8 Z" fill="#86EFAC" stroke="#15803D" stroke-width="2.4" />
+              <circle cx="18" cy="-44" r="6" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.6" />
+            </g>
+            <g transform="translate(102,178)">
+              <rect x="0" y="0" width="150" height="44" rx="12" fill="#FFFDF8" stroke="#DFD8C7" stroke-width="1.8" />
+              <text x="75" y="20" text-anchor="middle" font-size="11" fill="#144E78" font-weight="700">中国 34 省全点亮</text>
+              <text x="75" y="35" text-anchor="middle" font-size="10" fill="#78350F" font-weight="600">环球旅行护照</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="pg-hero-copy">
+          <span class="pg-hero-eyebrow">献给想想妈妈和想想的 3–6 岁地理游历馆</span>
+          <h2 class="pg-hero-title">先走遍中国 34 省，再飞跃七大洲去看世界</h2>
+          <p class="pg-hero-desc">
+            专为 3–6 岁小想想打造的零广告离线世界地图馆：收录全部 34 个省级行政区 + 7 大洲 48 个精选国家与自然奇观，超 82 张开放许可高清实拍地标与特色食物。可点亮「想想的旅行足迹护照」贴上留念照片，还有实时地球昼夜小钟、20+ 种语言你好发音墙、和妹妹《自然大百科》动物原产地联动，支持一键离线下载与 A4 环球护照打印！
+          </p>
+          <div class="pg-hero-actions">
+            <span class="pg-hero-btn">开始让足迹点亮世界 →</span>
+            <span class="pg-hero-btn pg-hero-btn-print">🖨️ A4 环球护照打印</span>
+            <span class="pg-hero-sub">34 中国省 · 48 世界奇观 · 82 实拍 · 10 手绘地理图</span>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+    {% include "partials/content.html" %}
+</div>{% endblock %}

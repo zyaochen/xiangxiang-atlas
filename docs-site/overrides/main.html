@@ -1,0 +1,28 @@
+{# Route homepage (ATLS-00) through home.html to render the World Atlas Hero above H1. #}
+{% set base_file = "home.html" if page and page.is_homepage else "base.html" %}
+{% extends base_file %}
+
+{% block announce %}
+  <div class="pg-announce">
+    <span class="pg-announce-dot" aria-hidden="true"></span>
+    <span class="pg-announce-tag">想想的世界地图游历馆</span>
+    <span class="pg-announce-text">中国 34 省 + 七大洲 48 国实拍地标 · 点亮旅行足迹 · 地球昼夜小钟 · 20+ 语言你好 · 一键离线</span>
+    <a class="pg-announce-cta" href="{{ 'playground/' | url }}">
+      <span>打开世界地图</span>
+      <span class="pg-announce-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="pg-announce-cta" href="{{ 'playground/#print' | url }}">
+      <span>🖨️ 环球护照打印</span>
+    </a>
+  </div>
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/site.css' | url }}">
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script src="{{ 'assets/javascripts/site.js' | url }}"></script>
+{% endblock %}

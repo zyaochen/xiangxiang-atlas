@@ -1,0 +1,31 @@
+{
+  "name": "想想的世界地图游历馆 · 3–6 岁",
+  "short_name": "想想世界地图",
+  "description": "献给想想妈妈和想想的零广告离线世界地图馆：中国 34 省 + 七大洲 48 国 82 张实拍地标 · 点亮旅行足迹护照 · 地球昼夜小钟 · 世界你好发音 · A4 环球护照打印。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FCFBF7",
+  "theme_color": "#1D6FA5",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

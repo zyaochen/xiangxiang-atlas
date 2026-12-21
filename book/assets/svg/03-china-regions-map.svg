@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" width="860" height="490" role="img" aria-label="03-china-regions-map">
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="490" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">中国 34 个省级行政区 · 七大地理片区一图记清</text>
+  <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">像一只昂首迎着太阳的大雄鸡，34 块拼图各有风景与拿手美食</text>
+  <rect x="36.0" y="98.0" width="250.0" height="112.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <text x="52.0" y="128.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#9A3412" text-anchor="start">华北（5）</text>
+  <text x="52.0" y="154.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">京 · 津 · 冀 · 晋 · 内蒙古</text>
+  <text x="52.0" y="178.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">长城故宫 · 大草原</text>
+  <rect x="305.0" y="98.0" width="250.0" height="112.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <text x="321.0" y="128.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E" text-anchor="start">东北（3）</text>
+  <text x="321.0" y="154.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">辽 · 吉 · 黑</text>
+  <text x="321.0" y="178.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">冰雪城堡 · 长白山天池</text>
+  <rect x="574.0" y="98.0" width="250.0" height="112.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="590.0" y="128.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#78350F" text-anchor="start">西北（5）</text>
+  <text x="590.0" y="154.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">陕 · 甘 · 青 · 宁 · 新</text>
+  <text x="590.0" y="178.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">兵马俑 · 月牙泉 · 天山</text>
+  <rect x="36.0" y="232.0" width="250.0" height="112.0" rx="14" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <text x="52.0" y="262.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#065F46" text-anchor="start">华东（8）</text>
+  <text x="52.0" y="288.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">沪·苏·浙·皖·闽·赣·鲁·台</text>
+  <text x="52.0" y="312.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">西湖园林 · 黄山 · 日月潭</text>
+  <rect x="305.0" y="232.0" width="250.0" height="112.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <text x="321.0" y="262.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#4C1D95" text-anchor="start">华中（3）</text>
+  <text x="321.0" y="288.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">豫 · 鄂 · 湘</text>
+  <text x="321.0" y="312.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">甲骨文 · 黄鹤楼 · 张家界</text>
+  <rect x="574.0" y="232.0" width="250.0" height="112.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <text x="590.0" y="262.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#9A3412" text-anchor="start">西南（5）</text>
+  <text x="590.0" y="288.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">渝 · 川 · 贵 · 云 · 藏</text>
+  <text x="590.0" y="312.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">大熊猫 · 亚洲象 · 珠峰</text>
+  <rect x="190.0" y="362.0" width="480.0" height="88.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <text x="206.0" y="392.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E" text-anchor="start">华南（5）：粤 · 桂 · 琼 · 港 · 澳</text>
+  <text x="206.0" y="418.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">桂林山水 · 广州早茶 · 三亚椰林 · 维港叮叮车 · 大三巴</text>
+  <text x="206.0" y="442.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="start">四季温暖花开不断，冬天也能去海边踩沙滩！</text>
+  <text x="430.0" y="472.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">5 + 3 + 5 + 8 + 3 + 5 + 5 = 34 个省级行政区（23 省 + 5 自治区 + 4 直辖市 + 2 特别行政区）</text>
+</svg>
