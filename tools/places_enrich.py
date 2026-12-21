@@ -9,9 +9,17 @@
 
 from __future__ import annotations
 
+from places_enrich_estates import estates, world_estates
+from places_enrich_estates2 import estates2
 from places_enrich_gold import gold_enrichment
 
 GOLD = gold_enrichment()
+ESTATES = estates()
+WORLD_ESTATES = world_estates()
+ESTATES2 = estates2()
+GOLD.update(ESTATES)
+GOLD.update(WORLD_ESTATES)
+GOLD.update(ESTATES2)
 
 # 中国 10 区域的区域级模板补充
 REGION_POEMS = {
