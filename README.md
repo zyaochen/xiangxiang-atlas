@@ -5,7 +5,7 @@
 - **在线电子书（推荐收藏在手机 / iPad 随时翻阅）**：<https://zyaochen.github.io/xiangxiang-atlas/>
 - **想想的世界地图游乐场（点亮足迹 · 实时地球时钟 · 世界你好发音墙 · 看照片猜地名 · 环球护照打印 · 一键离线包）**：<https://zyaochen.github.io/xiangxiang-atlas/playground/>
 - **从总览开始翻阅**：[`book/README.md`](book/README.md) ｜ **结构化数据**：[`data/places.json`](data/places.json) ｜ **图片署名清单**：[`CREDITS.md`](CREDITS.md)
-- **姐妹馆**：🌿 [想想的自然万物大百科](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🎠 [想想的 3–6 岁成长手账](https://zyaochen.github.io/xiangxiang-3to6/)
+- **姐妹馆**：🌿 [想想的自然万物大百科](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🎠 [想想的 3–6 岁成长手账](https://zyaochen.github.io/xiangxiang-3to6/) ｜ 🎨 [名画古典乐手作馆](https://zyaochen.github.io/xiangxiang-art-music/) ｜ 🏙️ [城市生活社会馆](https://zyaochen.github.io/xiangxiang-city-life/) ｜ 🏮 [中国文化时间长河馆](https://zyaochen.github.io/xiangxiang-culture-time/)
 
 ![想想的世界地图与中国游历馆全景路线](book/assets/svg/00-atlas-overview.svg)
 
