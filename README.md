@@ -1,5 +1,7 @@
 # 想想的世界地图与中国游历馆
 
+[![六馆首页](https://img.shields.io/badge/🏠-六馆首页-f5d8b5?style=flat-square)](https://zyaochen.github.io/xiangxiang/)
+
 > 献给**想想妈妈**和**想想**的 3–6 岁地理与人文游历绘本馆：完整走遍**中国 34 个省级行政区** + **七大洲 48 个世界精选国家与自然奇观**，配齐 **82 张本地开放许可高清实拍地标 WebP 照片** + **10 幅水彩暖纸手绘地理科普 SVG**，以及可点亮家庭旅行足迹、查看实时地球昼夜、跟读 20+ 种语言问候、一键离线下载的 **[想想的世界地图 PWA 游乐场]**。
 
 - **在线电子书（推荐收藏在手机 / iPad 随时翻阅）**：<https://zyaochen.github.io/xiangxiang-atlas/>
