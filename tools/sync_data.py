@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+from places_enrich import template_enrichment
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BOOK_DIR = ROOT / "book"
@@ -98,9 +100,104 @@ CHAPTER_SPEC = [
 ]
 
 
-def render_place_block(p: dict, m: dict) -> str:
+def _qa_block(qa: dict) -> str:
+    opts = qa.get("options") or []
+    if len(opts) != 3:
+        return ""
+    ans_idx = qa.get("answer", 0)
+    letters = ["A", "B", "C"]
+    lines = [f'\n??? tip "亲子小问答：{qa.get("q", "")}"']
+    options_str = " ｜ ".join(f"{letters[i]}. {o}" for i, o in enumerate(opts))
+    lines.append(f"    选项：{options_str}\n")
+    correct = opts[ans_idx]
+    lines.append(
+        f"    **答案**：**{letters[ans_idx]}. {correct}** — {qa.get('explain', '')}"
+    )
+    return "\n".join(lines)
+
+
+def _chapter_index_table(sub: list[dict], manifest: dict) -> str:
+    """章头词条速查表（编号 / 词条 / 地区 / 地标 / 美食）。"""
+    if not sub:
+        return ""
+    rows = [
+        f"## 本卷词条速查表（共 {len(sub)} 处）\n",
+        "| 编号 | 词条 | 地区 · 省会/中心 | 代表地标 | 代表美食 |",
+        "|---|---|---|---|---|",
+    ]
+    for p in sub:
+        rows.append(
+            f"| {p['code']} | **{p['name']}**（{p['pinyin']}） | {p['region']} · {p['hub']} | {p['landmark']} | {p['food']} |"
+        )
+    return "\n".join(rows) + "\n\n---\n"
+
+
+def _chapter_tail(sub: list[dict]) -> str:
+    """章末亲子问答 2 题 + 章手工作业 + 安静读 1 分钟。"""
+    if not sub:
+        return ""
+    # 选两条条目生成 quiz
+    a, b = (sub + sub)[0], (sub + sub)[1] if len(sub) > 1 else sub[0]
+    qa1 = {
+        "q": f"在「{a['name']}」旅行时，最适合带孩子吃一口的本地代表美食是什么？",
+        "options": [a["food"], "四川火锅", "北京烤鸭"],
+        "answer": 0,
+        "explain": f"答对啦！{a['name']}最具代表性的就是「{a['food']}」。",
+    }
+    qa2 = {
+        "q": f"「{b['name']}」地区最具代表性的地标或风景是哪一个？",
+        "options": [b["landmark"], "埃及金字塔", "南极冰原"],
+        "answer": 0,
+        "explain": f"答对啦！{b['name']}的招牌风景正是「{b['landmark']}」。",
+    }
+    region_eg = sub[0]
+    hands_on = (
+        f"### 🎨 章末亲子手工\n\n"
+        f"**「一章藏宝图」**：把本章 {len(sub)} 处地名都写在一张 A4 纸上（妈妈念、孩子写或画一个图标），"
+        f"让孩子给「最想去的一处」贴上 ✪ 星贴；晚上睡前一起跟着地图讲述「今天，我们从"
+        f" {region_eg['name']} 出发，途中又经过了哪些地方？」"
+    )
+    return (
+        "---\n\n"
+        "## 🌙 章末睡前 3 分钟\n\n"
+        + _qa_block(qa1).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 1')
+        + "\n\n"
+        + _qa_block(qa2).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 2')
+        + f"\n\n{hands_on}\n\n"
+        f"### 安静读 1 分钟\n\n"
+        f"合上书之前，让爸爸妈妈和孩子各自闭上眼睛 20 秒——回想今天读到的最有画面感的一处地方，"
+        f"用 1 句话告诉对方「为什么想记住它」。"
+    )
+
+
+def render_place_block(
+    p: dict, m: dict, places_by_id: dict[str, dict] | None = None
+) -> str:
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Open License")
+    en = template_enrichment(p)
+    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
+    looks = en.get("lookalikes") or []
+    if looks and places_by_id:
+        names = [places_by_id.get(x, {}).get("name", x) for x in looks]
+        looks_str = "、".join(f"「{n}」" for n in names)
+    elif looks:
+        looks_str = "、".join(f"「{x}」" for x in looks)
+    else:
+        # 模板：默认填同 region 其他 id
+        if places_by_id:
+            same_region = [
+                x["name"]
+                for x in places_by_id.values()
+                if x["region"] == p["region"] and x["id"] != p["id"]
+            ][:2]
+            looks_str = (
+                "、".join(f"「{n}」" for n in same_region)
+                if same_region
+                else "（本章内同类对照待补全）"
+            )
+        else:
+            looks_str = "（本章内同类对照待补全）"
     return f"""## {p["code"]} · {p["name"]}（{p["pinyin"]} · {p["en"]}）
 
 <div class="enc-card">
@@ -113,15 +210,26 @@ def render_place_block(p: dict, m: dict) -> str:
 
 ![{p["name"]} · {p["landmark"]}](assets/photos/{p["id"]}.webp)
 
+> **🌏 实地氛围**：{en["habitat"]}
+> **📜 时代背景**：{en["era_background"]}
+
 - **代表地标与风景**：{p["landmark"]}
 - **👶 3 岁指着看**：{p["age3"]}
 - **🤔 4 岁为什么**：{p["age4"]}
 - **🔬 5–6 岁小科学家**：{p["age5"]}
 - **✨ 哇！冷知识**：{p["fun_fact"]}
+- **🔍 放大镜 3 个特征**：
+{mag_lines}
+- **🎵 诗与歌谣**：{en["poem_or_song"]}
+- **🎨 亲子手工**：{en["hands_on"]}
+- **🤝 本地打招呼**：💬 {p["greeting"]}
 - **🐾 联动《自然大百科》**：{p["animal_name"]}
-- **🛡️ 安全与文明旅行提醒**：{p["safety"]}
+- **🛡️ 安全与文明旅行提醒**：{en["safety_tip"]}
+- **👀 同类对照**：{looks_str}
+- **📚 姐妹馆互链**：{en["sister_link"]}
 - *实拍图源：{author}（{lic}）*
 </div>
+{_qa_block(en.get("parent_qa", {}))}
 """
 
 
@@ -209,13 +317,18 @@ def render_outputs() -> dict[Path, str]:
 
     for fname, code, stage, title, scope, regions, svg_name in CHAPTER_SPEC:
         sub = [p for p in places if p["scope"] == scope and p["region"] in regions]
+        places_by_id = {p["id"]: p for p in places}
         chunks = [
             f"# {code}｜{stage}｜{title}\n",
             f"![{title}](assets/svg/{svg_name})\n",
             f"> 本章收录 **{len(sub)} 处目的地**，全部配有开放许可实拍地标、特色美食、当地问候语、3/4/5–6 岁三层口播与安全旅行提醒。\n",
+            _chapter_index_table(sub, manifest),
         ]
         for p in sub:
-            chunks.append(render_place_block(p, manifest.get(p["id"], {})))
+            chunks.append(
+                render_place_block(p, manifest.get(p["id"], {}), places_by_id)
+            )
+        chunks.append(_chapter_tail(sub))
         outputs[BOOK_DIR / fname] = "\n".join(chunks)
 
     svg_assets = [
