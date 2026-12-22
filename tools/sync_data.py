@@ -200,7 +200,7 @@ def render_place_block(
             looks_str = "（本章内同类对照待补全）"
     return f"""## {p["code"]} · {p["name"]}（{p["pinyin"]} · {p["en"]}）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">{p["region"]}</span>
   <span class="enc-pill">📍 {p["hub"]}</span>
@@ -338,16 +338,28 @@ def render_outputs() -> dict[Path, str]:
     pg_places = []
     for p in places:
         m = manifest.get(p["id"], {})
+        en = template_enrichment(p)
         item = dict(p)
         item["photo"] = f"../assets/photos/{p['id']}.webp"
         item["credit"] = (
             f"{m.get('author', 'Wikimedia Commons')}（{m.get('license', 'Open License')}）"
         )
         item["source_url"] = m.get("source_url", "")
+        for ek in (
+            "habitat",
+            "era_background",
+            "poem_or_song",
+            "hands_on",
+            "safety_tip",
+            "magnifier_3",
+            "parent_qa",
+            "lookalikes",
+        ):
+            item[ek] = en.get(ek)
         pg_places.append(item)
 
     payload = {
-        "version": "1.0",
+        "version": "2.0",
         "places": pg_places,
         "svgAssets": svg_assets,
     }

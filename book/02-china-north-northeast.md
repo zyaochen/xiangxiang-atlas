@@ -21,7 +21,7 @@
 
 ## A001 · 北京（Běi jīng · Beijing）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">华北</span>
   <span class="enc-pill">📍 北京市</span>
@@ -60,7 +60,7 @@
 
 ## A002 · 天津（Tiān jīn · Tianjin）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">华北</span>
   <span class="enc-pill">📍 天津市</span>
@@ -99,7 +99,7 @@
 
 ## A003 · 河北（Hé běi · Hebei）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">华北</span>
   <span class="enc-pill">📍 石家庄</span>
@@ -138,7 +138,7 @@
 
 ## A004 · 山西（Shān xī · Shanxi）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">华北</span>
   <span class="enc-pill">📍 太原</span>
@@ -177,7 +177,7 @@
 
 ## A005 · 内蒙古（Nèi měng gǔ · Inner Mongolia）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">华北</span>
   <span class="enc-pill">📍 呼和浩特</span>
@@ -216,7 +216,7 @@
 
 ## A006 · 辽宁（Liáo níng · Liaoning）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">东北</span>
   <span class="enc-pill">📍 沈阳</span>
@@ -255,7 +255,7 @@
 
 ## A007 · 吉林（Jí lín · Jilin）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">东北</span>
   <span class="enc-pill">📍 长春</span>
@@ -294,7 +294,7 @@
 
 ## A008 · 黑龙江（Hēi lóng jiāng · Heilongjiang）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">东北</span>
   <span class="enc-pill">📍 哈尔滨</span>

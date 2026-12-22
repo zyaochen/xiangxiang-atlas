@@ -9,7 +9,7 @@
   const SVG_ASSETS = DATA.svgAssets || [];
   const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
 
-  const CACHE_NAME = "xiangxiang-atlas-v1";
+  const CACHE_NAME = "xiangxiang-atlas-v2";
   const PROFILE_KEY = "xiangxiang_atlas_profile_v1";
   const IDB_NAME = "xiangxiang_atlas_photos_v1";
   const IDB_STORE = "place_photos";
@@ -612,8 +612,17 @@
       </div>
 
       <div class="safety-box">
-        <strong>🛡️ 安全与文明旅行提醒：</strong>${esc(p.safety)}
+        <strong>🛡️ 安全与文明旅行提醒：</strong>${esc(p.safety_tip || p.safety)}
       </div>
+
+      ${(p.habitat || p.era_background || (Array.isArray(p.magnifier_3) && p.magnifier_3.length) || p.poem_or_song || p.hands_on) ? `
+      <div class="info-grid" style="margin-top:0.65rem;">
+        ${p.habitat ? `<div class="info-tile"><strong>🌏 实地氛围</strong><p style="margin:0.35rem 0 0;">${esc(p.habitat)}</p></div>` : ""}
+        ${p.era_background ? `<div class="info-tile"><strong>📜 时代背景</strong><p style="margin:0.35rem 0 0;">${esc(p.era_background)}</p></div>` : ""}
+        ${Array.isArray(p.magnifier_3) && p.magnifier_3.length ? `<div class="info-tile"><strong>🔍 放大镜 3 个特征</strong><ul style="margin:0.35rem 0 0 1.1rem;padding:0;line-height:1.55;">${p.magnifier_3.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+        ${p.poem_or_song ? `<div class="info-tile"><strong>🎵 诗与歌谣</strong><p style="margin:0.35rem 0 0;">${esc(p.poem_or_song)}</p></div>` : ""}
+        ${p.hands_on ? `<div class="info-tile"><strong>🎨 亲子手工</strong><p style="margin:0.35rem 0 0;">${esc(p.hands_on)}</p></div>` : ""}
+      </div>` : ""}
 
       <div class="quiz-box">
         <strong>🎯 亲子小问答：${esc(p.quiz.q)}</strong>
