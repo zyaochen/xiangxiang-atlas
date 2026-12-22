@@ -95,12 +95,20 @@ def apply_fixes(gold: dict[str, dict]) -> None:
         gold[key] = patch
     for key, entry in list(gold.items()):
         cleaned = dict(entry)
-        for field in ("habitat", "era_background", "poem_or_song", "hands_on", "safety_tip", "sister_link"):
+        for field in (
+            "habitat",
+            "era_background",
+            "poem_or_song",
+            "hands_on",
+            "safety_tip",
+            "sister_link",
+        ):
             if isinstance(cleaned.get(field), str):
                 cleaned[field] = _clean_text(cleaned[field])
         if isinstance(cleaned.get("magnifier_3"), list):
             cleaned["magnifier_3"] = [
-                _clean_text(x) if isinstance(x, str) else x for x in cleaned["magnifier_3"]
+                _clean_text(x) if isinstance(x, str) else x
+                for x in cleaned["magnifier_3"]
             ]
         qa = cleaned.get("parent_qa")
         if isinstance(qa, dict):
