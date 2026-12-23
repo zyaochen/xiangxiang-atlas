@@ -91,7 +91,7 @@
 - **🛡️ 安全与文明旅行提醒**：韩国公交现代化程度高，孩子可以使用 T-money 卡；韩国是「美食之国」，但泡菜辣，孩子要适量；韩国人热情，但请使用礼貌的方式交流。
 - **👀 同类对照**：「日本」、「韩国」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看「韩流」](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看济州岛](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：Gzzz（CC BY-SA 4.0）*
+- *实拍图源：Basile Morin（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：韩国的首都叫什么？"
@@ -169,7 +169,7 @@
 - **🛡️ 安全与文明旅行提醒**：新加坡地处热带（全年 30°C+），孩子要带防晒霜；新加坡是「城市国家」，治安极佳，但请礼让他人；新加坡英语、华语、马来语、泰米尔语四种官方语言并存，请礼貌回应。
 - **👀 同类对照**：「香港」、「马来西亚」
 - **📚 姐妹馆互链**：🌆 [去《世界地图馆》看香港](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [去《中国文化长河馆》看狮城观音庙](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Slaffka Che（CC BY 3.0）*
+- *实拍图源：Photograph by Mike Peel ( www.mikepeel.net ).（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：新加坡的官方语言有几种？"
@@ -325,7 +325,7 @@
 - **🛡️ 安全与文明旅行提醒**：阿联酋「着装规定」严格，女性出门要穿长裤或长裙，男性不穿短裤；阿联酋「互联网上不去部分社交网站」，请使用国内网络；阿联酋是「伊斯兰教国家」，请用礼貌的方式交流。
 - **👀 同类对照**：「马尔代夫」、「新加坡」
 - **📚 姐妹馆互链**：🏙️ [去《城市生活社会馆》看阿联酋](https://zyaochen.github.io/xiangxiang-city-life/) ｜ 🏮 [去《中国文化长河馆》看「伊斯兰艺术」](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Member of the Expedition 22 crew.（Public domain）*
+- *实拍图源：imran shahabuddin（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：世界最高人造建筑哈利法塔在哪个国家？"

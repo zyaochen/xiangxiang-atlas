@@ -206,7 +206,7 @@
 - **🛡️ 安全与文明旅行提醒**：草原紫外线强，大人孩子都要防晒；不接近马群羊群奔跑（孩子易被踢伤）；进入蒙古包前先敲门得到允许；草原公路开车限速 80km/h，不疲劳驾驶。
 - **👀 同类对照**：「新疆」、「青海」
 - **📚 姐妹馆互链**：🐴 [去自然大百科看骆驼](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看蒙古族长调](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Ivar Leidus（CC BY-SA 4.0）*
+- *实拍图源：大漠1208（CC BY 3.0）*
 </div>
 
 ??? tip "亲子小问答：蒙古族的传统体育运动会是哪 3 项？"
@@ -323,7 +323,7 @@
 - **🛡️ 安全与文明旅行提醒**：哈尔滨冬季平均 -20°C，孩子必须戴棉帽 + 围巾 + 厚手套；冰雪大世界排队人数多，孩子必须牵紧大人手；黑龙江边境线长，漠河与俄罗斯接壤，出入要带身份证件。
 - **👀 同类对照**：「吉林」、「辽宁」
 - **📚 姐妹馆互链**：🌨️ [去《自然大百科》看北极熊](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《世界地图馆》看俄罗斯](https://zyaochen.github.io/xiangxiang-atlas/)
-- *实拍图源：NASA/GSFC/METI/ERSDAC/JAROS, and the U.S./Japan ASTER Science Team.（Public domain）*
+- *实拍图源：N509FZ（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：中国最北的县城叫什么？"

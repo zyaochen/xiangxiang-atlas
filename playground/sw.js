@@ -1,5 +1,5 @@
-/* Offline-first Service Worker v3 for 想想的世界地图游历馆 */
-const CACHE_NAME = "xiangxiang-atlas-v3";
+/* Offline-first Service Worker v4 for 想想的世界地图游历馆 */
+const CACHE_NAME = "xiangxiang-atlas-v4";
 const CORE_ASSETS = [
   "./",
   "./index.html",

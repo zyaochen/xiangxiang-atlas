@@ -89,7 +89,7 @@
 - **🛡️ 安全与文明旅行提醒**：武汉夏季湿热，孩子要带清凉贴；武汉大学樱花季（3 月）人很多，孩子要牵紧大人手；长江边风大，孩子要穿外套。
 - **👀 同类对照**：「湖南」、「江西」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看屈原与端午](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看白鹭](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：No machine-readable author provided. 风之清扬 assumed (based on copyright claims).（CC BY-SA 3.0）*
+- *实拍图源：MonsieurRoi（CC BY-SA 3.0）*
 </div>
 
 ??? tip "亲子小问答：湖北省的省会是哪个城市？"
@@ -245,7 +245,7 @@
 - **🛡️ 安全与文明旅行提醒**：海南阳光强烈，孩子必须防晒（防晒霜 + 遮阳帽 + 墨镜）；海边游泳必须有大人陪同，「下海必须有大人在身边」；不擅自攀爬椰子树。
 - **👀 同类对照**：「台湾」、「福建」
 - **📚 姐妹馆互链**：🌴 [去自然大百科看椰林海岸](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看黎族织锦](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：NASA（Public domain）*
+- *实拍图源：Anna Frodesiak（Public domain）*
 </div>
 
 ??? tip "亲子小问答：中国最南端的省份是哪个？"
@@ -284,7 +284,7 @@
 - **🛡️ 安全与文明旅行提醒**：香港是国际化都市，语言以「粤语 + 英语」为主，普通话亦通行；维多利亚港夜景灯光表演每晚 20:00 准时开始；香港治安好，但人口密度高，孩子要牵紧大人手。
 - **👀 同类对照**：「广东」、「澳门」
 - **📚 姐妹馆互链**：🌆 [去《世界地图馆》看伦敦 / 纽约](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [去《中国文化长河馆》看舞火龙](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：MichaelGonzalez26（Public domain）*
+- *实拍图源：Benh LIEU SONG  ( Flickr )（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：香港回归中国的年份是？"

@@ -206,7 +206,7 @@
 - **🛡️ 安全与文明旅行提醒**：巴布亚新几内亚是「伊斯兰教」国家，孩子是「伊斯兰教」的「伊斯兰教」。
 - **👀 同类对照**：「澳大利亚」、「新西兰」
 - **📚 姐妹馆互链**：🌿 [去自然大百科看巴布亚新几内亚](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看巴布亚新几内亚](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：NASA（Public domain）*
+- *实拍图源：JJ Harrison（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：「天堂鸟」（Huli Wigmen）是巴布亚新几内亚的是？"

@@ -35,11 +35,11 @@
     },
     "neimenggu": {
       "file": "book/assets/photos/neimenggu.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bultfonteinite_-_Linxi,_Chifeng_City,_Inner_Mongolia,_China.jpg",
-      "license": "CC BY-SA 4.0",
-      "author": "Ivar Leidus",
-      "bytes": 23816,
-      "sha256": "4938430f3a7740e8f1385c2826dea97a7e666201c9fe448780795dfd9f57d64b"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94_%E5%93%88%E5%85%8B_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "author": "大漠1208",
+      "bytes": 69856,
+      "sha256": "49d74bc72545326cf99b7baae22236d09f453a2912a1ddc1087943e641240ea8"
     },
     "liaoning": {
       "file": "book/assets/photos/liaoning.webp",
@@ -59,11 +59,11 @@
     },
     "heilongjiang": {
       "file": "book/assets/photos/heilongjiang.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:SonghuaRiver_ASTER_20020401.jpg",
-      "license": "Public domain",
-      "author": "NASA/GSFC/METI/ERSDAC/JAROS, and the U.S./Japan ASTER Science Team.",
-      "bytes": 69948,
-      "sha256": "1de95eecfbf4366737aca639fc444ed3ce7bedfd1d2388624a05d1dd0a9477ea"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "N509FZ",
+      "bytes": 213548,
+      "sha256": "9a2ce42b31753b0c1cc497fc09ea60a7a51a1b75bf139c3963dce7b8607b20fc"
     },
     "shanghai": {
       "file": "book/assets/photos/shanghai.webp",
@@ -75,35 +75,35 @@
     },
     "jiangsu": {
       "file": "book/assets/photos/jiangsu.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou,_Jingsu,_China_(ASTER).jpg",
-      "license": "Public domain",
-      "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
-      "bytes": 63982,
-      "sha256": "ac2ac24b8fbcc0a1344da75750a8f6a8a9f2a3de49641d5f31dacc4e94bf848c"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "ScareCriterion12",
+      "bytes": 241954,
+      "sha256": "39b3333e564cb4a0f062302d6826f5742cffaa7eb8af29fbae9f66d0c757c539"
     },
     "zhejiang": {
       "file": "book/assets/photos/zhejiang.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:City_of_Wuyi,_Zhejiang_in_1968_by_CORONA_satellite.jpg",
-      "license": "Public domain",
-      "author": "CIA/NRO/USGS",
-      "bytes": 26940,
-      "sha256": "dcc48b3e13e8453e819e55867fb8e5e31bb8b8f77f5cff2ce56ae5c11c30df66"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_Lake%2C_Hangzhou_2025.jpg",
+      "license": "CC BY 4.0",
+      "author": "Takashishin",
+      "bytes": 150340,
+      "sha256": "91e8235afc55731e0f0a9d809b15a08dd5df3eca350a1937660abb9de56f242c"
     },
     "anhui": {
       "file": "book/assets/photos/anhui.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Straat_verkoper_in_Wuhu,_Anhui,_China.jpg",
-      "license": "CC BY 4.0",
-      "author": "LianIsland",
-      "bytes": 31024,
-      "sha256": "e3317f1e0cdacc8a71472577e6d37383635873cd94f97aa30ca083f1ca29c4c9"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHuangshan_pic_4.jpg",
+      "license": "CC BY 2.0",
+      "author": "Chi King",
+      "bytes": 144066,
+      "sha256": "792d59629648d25bce93123c2d6b6676bdaf045f672b0349d3ef7cd501fb7940"
     },
     "fujian": {
       "file": "book/assets/photos/fujian.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:City_Light_And_Shadow_(248569385).jpeg",
-      "license": "CC BY-SA 3.0",
-      "author": "Vision Ease",
-      "bytes": 33720,
-      "sha256": "7dceac22403452352066398834026b63b0e18cdbfdee6a4a9efa815d45b0c701"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_round%2C_one_oval%2C_one_square_%2816831811084%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "Scott Edmunds",
+      "bytes": 334054,
+      "sha256": "114379338d1f7159d2e24f5b9774ffd7fcdf45bb48b67c2802fcd397ee67996d"
     },
     "jiangxi": {
       "file": "book/assets/photos/jiangxi.webp",
@@ -115,11 +115,11 @@
     },
     "shandong": {
       "file": "book/assets/photos/shandong.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Qingdao_West_Coast_vs_Beijing_Guoan_20240811.jpg",
-      "license": "CC0",
-      "author": "IDontHaveSkype",
-      "bytes": 23024,
-      "sha256": "c271d56d5e2a925e9df4dd77b869f391c6fee9b8e12a5047a2cad17f6ebbe5ed"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A50304-Taishan_%2849055660366%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "bytes": 203534,
+      "sha256": "92a059f240384c62c2262576db19e3b6f169f03843b2bc6fb9a16fe3bf218ba1"
     },
     "taiwan": {
       "file": "book/assets/photos/taiwan.webp",
@@ -139,11 +139,11 @@
     },
     "hubei": {
       "file": "book/assets/photos/hubei.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:HUBEI_MUSEUME_OF_ART.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACN_-_Hubei_-_Wuhan_-_Kranichpagode.jpg",
       "license": "CC BY-SA 3.0",
-      "author": "No machine-readable author provided. 风之清扬 assumed (based on copyright claims).",
-      "bytes": 23210,
-      "sha256": "61fcb17c180909a6bb5756754b22c907274d831c054611999ad505a897cb0fb2"
+      "author": "MonsieurRoi",
+      "bytes": 172634,
+      "sha256": "65627134b1bf444692c7484050613dc7a78cb84f0a06107d811d939432b7c40c"
     },
     "hunan": {
       "file": "book/assets/photos/hunan.webp",
@@ -171,19 +171,19 @@
     },
     "hainan": {
       "file": "book/assets/photos/hainan.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hainan_NASA_Terra_MODIS_2020-11-13.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AYalong_Bay_01.jpg",
       "license": "Public domain",
-      "author": "NASA",
-      "bytes": 33884,
-      "sha256": "a1d7a1e5c9f2a4b8448b47ee92cc1f357f2f99159a068eab3038fe4bc79ad950"
+      "author": "Anna Frodesiak",
+      "bytes": 58630,
+      "sha256": "16904e2d62a0e94476c1039a5118200cf0150b742ce32d5c4e32e902f3178cd0"
     },
     "hongkong": {
       "file": "book/assets/photos/hongkong.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Recent_Entrance_to_Paradise.webp",
-      "license": "Public domain",
-      "author": "MichaelGonzalez26",
-      "bytes": 64298,
-      "sha256": "831bf7dc7621fd0eae7d8ed570959fb99c95f5abe099427108f7d66f78ca2ae5"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHong_Kong_Harbour_Night_2019-06-11.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benh LIEU SONG  ( Flickr )",
+      "bytes": 176556,
+      "sha256": "bbe3955d4780be426c24957ccfe48bf5d22db0edb2637b7fbebfffadf62c539e"
     },
     "macau": {
       "file": "book/assets/photos/macau.webp",
@@ -195,11 +195,11 @@
     },
     "chongqing": {
       "file": "book/assets/photos/chongqing.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Industry_at_Chongqing_in_1988.jpg",
-      "license": "CC0",
-      "author": "Jan Kranendonk ( https://www.jankranendonk.nl )",
-      "bytes": 32340,
-      "sha256": "4d28b01c70e3657e13196cb8ce6abc78b563917c41bc1906856716d2d09f5684"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A31487-Chongqing_%2830850455817%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "bytes": 264122,
+      "sha256": "13b4ec84db3c98fe681b441673b036afd81e5bf4c79475b293a162c1a8aaae9a"
     },
     "sichuan": {
       "file": "book/assets/photos/sichuan.webp",
@@ -211,11 +211,11 @@
     },
     "guizhou": {
       "file": "book/assets/photos/guizhou.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_59_Guizhou_2.jpg",
-      "license": "Public domain",
-      "author": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "bytes": 49474,
-      "sha256": "1a74cca2dd3a92888f654910366cb17a1c65d75720d65c9d356ccda21faef3ac"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%BB%84%E6%9E%9C%E6%A0%91%E7%80%91%E5%B8%83_2026-07-31_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kcx36",
+      "bytes": 186510,
+      "sha256": "bac1d45ebae26b536b1532abad1d3de7618e880e1cf62634642dd6e0dd891597"
     },
     "yunnan": {
       "file": "book/assets/photos/yunnan.webp",
@@ -235,11 +235,11 @@
     },
     "shaanxi": {
       "file": "book/assets/photos/shaanxi.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lintong,_Xi%27an,_Shaanxi,_China_-_panoramio.jpg",
-      "license": "CC BY-SA 3.0",
-      "author": "张元柏",
-      "bytes": 31692,
-      "sha256": "1544ce8a467d0aa9a330b78a3c18009723a2d540d669be2105690229366caa51"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A51714-Terracota-Army.jpg",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "bytes": 166118,
+      "sha256": "2c7ac6195f07928a44a24f787537f1548cc5d27fd3211c27e56e09b9a225ecb8"
     },
     "gansu": {
       "file": "book/assets/photos/gansu.webp",
@@ -283,11 +283,11 @@
     },
     "south-korea": {
       "file": "book/assets/photos/south-korea.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Heap_of_cans_South_Korea_Pavilion_Expo_2015.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFront_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg",
       "license": "CC BY-SA 4.0",
-      "author": "Gzzz",
-      "bytes": 48290,
-      "sha256": "48f649c854dcccce4ba9320eca9a495390596cd3647ccaea9641dbc26aea57a2"
+      "author": "Basile Morin",
+      "bytes": 132398,
+      "sha256": "18fa7b06f8a4ee18cb60c8fa3697e927cf137177a4168e72d3df7ffa66cbfd6e"
     },
     "thailand": {
       "file": "book/assets/photos/thailand.webp",
@@ -299,11 +299,11 @@
     },
     "singapore": {
       "file": "book/assets/photos/singapore.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(101127635).jpeg",
-      "license": "CC BY 3.0",
-      "author": "Slaffka Che",
-      "bytes": 37798,
-      "sha256": "a891dd6998ac2ebdced423887b08c7e36c52f119902b0ff531128991800c105b"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAt_Singapore_2023_125_-_At_Supertree_Grove.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "bytes": 158868,
+      "sha256": "ad0938ce4239375cd950fb1e8a0a1a213cdbb741aaefe450ee9b6d79ab3129df"
     },
     "india": {
       "file": "book/assets/photos/india.webp",
@@ -331,11 +331,11 @@
     },
     "uae": {
       "file": "book/assets/photos/uae.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg.jpg",
-      "license": "Public domain",
-      "author": "Member of the Expedition 22 crew.",
-      "bytes": 30220,
-      "sha256": "48fa5629c4758541da49c047cb7f196e351a6c5f4195153ddca5778759c27673"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABurj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "imran shahabuddin",
+      "bytes": 47356,
+      "sha256": "9bd3f89f1e6d7dcb7812f78a27ac7f21f5e682f2196e99c7aa171dcfc7f16c73"
     },
     "turkey": {
       "file": "book/assets/photos/turkey.webp",
@@ -379,19 +379,19 @@
     },
     "switzerland": {
       "file": "book/assets/photos/switzerland.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACH.VS.Zermatt_2021-10-17_Matterhorn_8726.jpg",
       "license": "CC BY-SA 4.0",
-      "author": "Giles Laurent",
-      "bytes": 21914,
-      "sha256": "6fe6ec295fdcf632801c769684441210f9c8fe54fa53165ceafe4012d48aaad9"
+      "author": "Roy Egloff",
+      "bytes": 208142,
+      "sha256": "b6a2faf24af659fe1429d9c386e8a055b8fa05878dc80039e5bbb7ff0e4c1bfa"
     },
     "netherlands": {
       "file": "book/assets/photos/netherlands.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Karakteristieke_boerderij,_Aldlansdyk_in_Cornjum_02.jpg",
-      "license": "CC BY-SA 4.0",
-      "author": "Dominicus Johannes Bergsma",
-      "bytes": 32252,
-      "sha256": "eff2880b67ccf707073f78d32d452b59efe0e313143c66f9802e0a7671000764"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKinderdijkMolens02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lucas Hirschegger",
+      "bytes": 87446,
+      "sha256": "adfa8ca663cdfd4f90001c1e53d26549f06fd8af8ce82b96e13b959d089aa1d9"
     },
     "greece": {
       "file": "book/assets/photos/greece.webp",
@@ -427,11 +427,11 @@
     },
     "iceland": {
       "file": "book/assets/photos/iceland.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg",
-      "license": "Public domain",
-      "author": "Jeff Schmaltz",
-      "bytes": 45414,
-      "sha256": "1e74a21af99a3a121d6f95c0b057c48d58b2740f9a2e1caad4214462c3d8e3f2"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGullfoss_from_the_Air_%28cropped%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nickspix",
+      "bytes": 195548,
+      "sha256": "b588dd09fa535c2a722ba98793f3f2eaa6e80be9b262880db61b5f746e04c383"
     },
     "finland": {
       "file": "book/assets/photos/finland.webp",
@@ -443,27 +443,27 @@
     },
     "russia": {
       "file": "book/assets/photos/russia.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ergaki,_Buiba_Valley,_Western_Sayan_Mountains,_Krasnoyarsk_Krai,_Russia.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMoscow_-_2025_-_Day_view_of_St._Basil%27s_Cathedral_and_the_monument_to_Minin_and_Pozharsky.jpg",
       "license": "CC BY 4.0",
-      "author": "Vyacheslav Argenberg",
-      "bytes": 56510,
-      "sha256": "28052712f26dc58f278c0a8fc7c7075c75db41e693a3f24599cd8584e6435930"
+      "author": "Юрий Д.К.",
+      "bytes": 165090,
+      "sha256": "dd6dc82a69361f7a5ded3131d9b58be8f1a41406032d1f682ec2b92f255b51c8"
     },
     "egypt": {
       "file": "book/assets/photos/egypt.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Constructing_Egypt%E2%80%99s_New_Capital_(153237_-_2_20240809_lrg).jpg",
-      "license": "Public domain",
-      "author": "NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Linds...",
-      "bytes": 42022,
-      "sha256": "f2ecb767c9081ca7f715db97daedb45a062d970ea3af1495699223b8ea7cba9c"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAll_Gizah_Pyramids.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Ricardo Liberato",
+      "bytes": 135324,
+      "sha256": "1a079ca47a389a1e9f7310090874d7c8306131ea5b2a080e142aaacdf1c70502"
     },
     "kenya": {
       "file": "book/assets/photos/kenya.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_A9641_NLGRF_photo_contact_sheet_(1976-05-03)(Gerald_Ford_Library).jpg",
-      "license": "Public domain",
-      "author": "White House Photographic Office (WHPO) - Thomas",
-      "bytes": 26288,
-      "sha256": "b2462192752b5f25cccacbca05fb0e74fb4c299743905e82401d512ccf78ae0b"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAfrican_Sunrise%2C_Amboseli_National_Park_%2830385097358%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ray in Manila",
+      "bytes": 30718,
+      "sha256": "fd80ed29422bf296ce7dc49865a51f313affb69e10bfbbc86c008be8a5d98494"
     },
     "morocco": {
       "file": "book/assets/photos/morocco.webp",
@@ -563,11 +563,11 @@
     },
     "argentina": {
       "file": "book/assets/photos/argentina.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Volcanic_Plateaus_in_Argentina_Seen_From_Space_(32288627968).jpg",
-      "license": "CC BY 2.0",
-      "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
-      "bytes": 53934,
-      "sha256": "479590a1c658c9c1b671332cc354a5752b8123d796ec139f8732a18626717fe4"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APerito_Moreno_Glacier_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Fernando",
+      "bytes": 108122,
+      "sha256": "3a954503ec879d9e1f7cd6bb8d19f3e38f5497351858f29bef39e000fc892880"
     },
     "chile": {
       "file": "book/assets/photos/chile.webp",
@@ -627,11 +627,11 @@
     },
     "papua-new-guinea": {
       "file": "book/assets/photos/papua-new-guinea.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Malai_Island,_Papua_New_Guinea,_Landsat.png",
-      "license": "Public domain",
-      "author": "NASA",
-      "bytes": 12316,
-      "sha256": "efe4f527e32c8f4bbd4cb11f1996ce9251ae1d3b9ce7910c417077e4385c6d39"
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARaggiana_Bird-of-paradise_0A2A5379.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JJ Harrison",
+      "bytes": 109568,
+      "sha256": "7c30523b5d2f5f0f939a27f068183808c600a81de550cc27cf8717408e019635"
     },
     "antarctica": {
       "file": "book/assets/photos/antarctica.webp",

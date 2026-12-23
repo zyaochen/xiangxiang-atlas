@@ -52,7 +52,7 @@
 - **🛡️ 安全与文明旅行提醒**：重庆夏季湿热（40°C+），孩子要带清凉贴；重庆冬季多雾（冬季能见度常常 200 米以下），孩子出门一定要跟紧大人；重庆多坡，孩子请大人带路。
 - **👀 同类对照**：「四川」、「贵州」
 - **📚 姐妹馆互链**：🌶️ [去《城市生活社会馆》看重庆菜市场](https://zyaochen.github.io/xiangxiang-city-life/) ｜ 🏮 [去《中国文化长河馆》看川剧变脸](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Jan Kranendonk ( https://www.jankranendonk.nl )（CC0）*
+- *实拍图源：xiquinhosilva（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：重庆为什么叫「山城」？"
@@ -130,7 +130,7 @@
 - **🛡️ 安全与文明旅行提醒**：贵州夏季多雨，孩子要带雨具；苗族、侗族聚居区是孩子的乐园，请用礼貌的方式交流；苗族禁忌：「不摸小孩子的头」，「不拍打妇女的肩膀」。
 - **👀 同类对照**：「云南」、「广西」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看侗族大歌](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看贵州猕猴](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song（Public domain）*
+- *实拍图源：Kcx36（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：中国最大的瀑布在哪个省？"
@@ -247,7 +247,7 @@
 - **🛡️ 安全与文明旅行提醒**：西安古城墙上人多，孩子要牵紧大人手；兵马俑博物馆内请勿大声喧哗，「一的问题是「秦俑」的精仿品不能购买回家（法律禁止）；西安美食偏辣偏油腻，孩子谨慎尝试。
 - **👀 同类对照**：「河南」、「山西」
 - **📚 姐妹馆互链**：🎨 [去《名画馆》看唐三彩](https://zyaochen.github.io/xiangxiang-art-music/) ｜ 🏮 [去《中国文化长河馆》看关中面皮](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：张元柏（CC BY-SA 3.0）*
+- *实拍图源：xiquinhosilva（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：秦兵马俑被发现于哪一年？"

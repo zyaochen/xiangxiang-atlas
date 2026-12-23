@@ -171,7 +171,7 @@
 - **🛡️ 安全与文明旅行提醒**：瑞士铁路（SBB）是世界准点率最高的，请大人遵守交通规则；瑞士不讲「宗教语言」，请用礼貌的方式交流。
 - **👀 同类对照**：「德国」、「瑞士」
 - **📚 姐妹馆互链**：🎨 [去《名画馆》看「瑞士画派」与「佛朗哥派」](https://zyaochen.github.io/xiangxiang-art-music/) ｜ 🏮 [去《中国文化长河馆》看「瑞士手表」](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Giles Laurent（CC BY-SA 4.0）*
+- *实拍图源：Roy Egloff（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：瑞士的官方语言有几种？"
@@ -210,7 +210,7 @@
 - **🛡️ 安全与文明旅行提醒**：荷兰是自行车王国，过马路请先看自行车道再看汽车道；阿姆斯特丹运河很多，孩子请勿翻越护栏；郁金香花季是 4 月，其他季节请到室内博物馆看梵高。
 - **👀 同类对照**：「德国」、「英国」
 - **📚 姐妹馆互链**：🎨 [去《名画馆》看梵高](https://zyaochen.github.io/xiangxiang-art-music/) ｜ 🌿 [去自然大百科看郁金香](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：Dominicus Johannes Bergsma（CC BY-SA 4.0）*
+- *实拍图源：Lucas Hirschegger（CC BY-SA 3.0）*
 </div>
 
 ??? tip "亲子小问答：荷兰的国花是什么？"
@@ -405,7 +405,7 @@
 - **🛡️ 安全与文明旅行提醒**：冰岛纬度极高，每年有 1-6 个月「极夜」或「极昼」；冰岛经常火山喷发，请大人关注冰岛新闻报道。
 - **👀 同类对照**：「挪威」、「格陵兰」
 - **📚 姐妹馆互链**：🌊 [去自然大百科看冰岛蓝湖](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看「冰岛萨加」](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Jeff Schmaltz（Public domain）*
+- *实拍图源：Nickspix（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：世界上「人口密度最低」的国家是哪个？"
@@ -483,7 +483,7 @@
 - **🛡️ 安全与文明旅行提醒**：俄罗斯冬季严寒（-30°C 以下），孩子要穿保暖羽绒服；俄罗斯是咖啡文化国家，请礼貌与人交流；贝加尔湖地带位于远东，需大人陪同。
 - **👀 同类对照**：「加拿大」、「芬兰」
 - **📚 姐妹馆互链**：🕌 [去自然大百科看西伯利亚虎](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看俄罗斯套娃](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：Vyacheslav Argenberg（CC BY 4.0）*
+- *实拍图源：Юрий Д.К.（CC BY 4.0）*
 </div>
 
 ??? tip "亲子小问答：地球面积最大的国家是哪个？"

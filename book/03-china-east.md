@@ -89,7 +89,7 @@
 - **🛡️ 安全与文明旅行提醒**：苏州园林巷道复杂，孩子要牵紧大人手；南京公交马桶较少，孩子要跟着大人；京杭大运河风景好，但水域多，孩子勿翻越护栏。
 - **👀 同类对照**：「浙江」、「安徽」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看苏州评弹](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看苏州园林竹林](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team（Public domain）*
+- *实拍图源：ScareCriterion12（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：苏州园林为什么被联合国教科文组织列为世界文化遗产？"
@@ -128,7 +128,7 @@
 - **🛡️ 安全与文明旅行提醒**：西湖游览人数极多，孩子要牵紧大人手；夏天杭州多雷阵雨，出门要带雨伞；温州商人温暖，但市场价格有浮动，教孩子从小学会「货比三家」。
 - **👀 同类对照**：「江苏」、「安徽」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看白蛇传](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看西湖荷花](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：CIA/NRO/USGS（Public domain）*
+- *实拍图源：Takashishin（CC BY 4.0）*
 </div>
 
 ??? tip "亲子小问答：苏轼用什么比喻杭州西湖？"
@@ -167,7 +167,7 @@
 - **🛡️ 安全与文明旅行提醒**：黄山登山台阶陡，孩子必须由大人陪同；宏村街道类似迷宫，孩子离开大人容易迷路；九华山是佛教圣地，孩子要懂得「进殿不大声说话」的礼仪。
 - **👀 同类对照**：「江苏」、「江西」
 - **📚 姐妹馆互链**：🏮 [去《名画馆》看新安画派](https://zyaochen.github.io/xiangxiang-art-music/) ｜ 🌿 [去自然大百科看黄山猕猴](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：LianIsland（CC BY 4.0）*
+- *实拍图源：Chi King（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：黄山最出名的松树叫什么？"
@@ -206,7 +206,7 @@
 - **🛡️ 安全与文明旅行提醒**：福建岛屿多，出海一定要看好孩子；武夷山景区多台阶，孩子要穿防滑鞋；闽南人热情，但说话快，孩子请大人陪同交流。
 - **👀 同类对照**：「浙江」、「广东」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看福建客家山歌](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看红树林](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：Vision Ease（CC BY-SA 3.0）*
+- *实拍图源：Scott Edmunds（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：福建土楼多是什么形状？"
@@ -284,7 +284,7 @@
 - **🛡️ 安全与文明旅行提醒**：泰山登山台阶极多，孩子必须由大人陪同并请专业导游带路；青岛崂山景区夏季多雨，孩子要带雨具；济南冬天湿冷，孩子要穿保暖衣。
 - **👀 同类对照**：「江苏」、「河南」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看孔子六艺](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看黄河鲤鱼](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：IDontHaveSkype（CC0）*
+- *实拍图源：xiquinhosilva（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：「五岳之首」是山东哪座山？"

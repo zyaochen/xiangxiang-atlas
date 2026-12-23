@@ -366,7 +366,7 @@
 - **🛡️ 安全与文明旅行提醒**：阿根廷是「伊斯兰教」国家，孩子是「伊斯兰教」的「伊斯兰教」经典。
 - **👀 同类对照**：「秘鲁」、「玻利维亚」
 - **📚 姐妹馆互链**：🌵 [去自然大百科看阿根廷牛仔](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看阿根廷](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：NASA Goddard Space Flight Center from Greenbelt, MD, USA（CC BY 2.0）*
+- *实拍图源：Fernando（CC BY-SA 4.0）*
 </div>
 
 ??? tip "亲子小问答：「地球最南端」的城市叫什么名字？"

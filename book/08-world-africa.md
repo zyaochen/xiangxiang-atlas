@@ -48,7 +48,7 @@
 - **🛡️ 安全与文明旅行提醒**：埃及夏季热（40°C+），孩子要 Sun Protection；埃及是「伊斯兰教国家」，请礼貌与人交流；金字塔园区内请勿大声喧哗。
 - **👀 同类对照**：「土耳其」、「希腊」
 - **📚 姐妹馆互链**：🕌 [去自然大百科看埃及眼镜蛇](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化长河馆》看埃及博物馆](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *实拍图源：NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Linds...（Public domain）*
+- *实拍图源：Ricardo Liberato（CC BY-SA 2.0）*
 </div>
 
 ??? tip "亲子小问答：「古代世界七大奇迹」之一的金字塔位于哪个国家？"
@@ -87,7 +87,7 @@
 - **🛡️ 安全与文明旅行提醒**：肯尼亚野生动物保护区是「高风险区」，孩子必须由大人陪同；肯尼亚是「伊斯兰教」国家，请礼貌与人交流；肯尼亚「伊斯兰教」女性游客出门必须披头。
 - **👀 同类对照**：「坦桑尼亚」、「南非」
 - **📚 姐妹馆互链**：🏮 [去《中国文化长河馆》看肯尼亚](https://zyaochen.github.io/xiangxiang-culture-time/) ｜ 🌿 [去自然大百科看非洲动物](https://zyaochen.github.io/xiangxiang-encyclopedia/)
-- *实拍图源：White House Photographic Office (WHPO) - Thomas（Public domain）*
+- *实拍图源：Ray in Manila（CC BY 2.0）*
 </div>
 
 ??? tip "亲子小问答：「动物大迁徙」的「最多的」动物有「1,000 多万」，发生在哪个国家？"
