@@ -44,6 +44,7 @@
     <nav class="tab-bar" role="tablist" aria-label="世界地图功能切换">
       <button class="tab-btn active" data-tab="explore" type="button">🔍 图鉴（82）</button>
       <button class="tab-btn" data-tab="footprint" type="button">🗺️ 旅行足迹</button>
+      <button class="tab-btn" data-tab="records" type="button">🏆 地理之最</button>
       <button class="tab-btn" data-tab="clock" type="button">⏰ 昼夜小钟</button>
       <button class="tab-btn" data-tab="greetings" type="button">💬 世界你好</button>
       <button class="tab-btn" data-tab="quiz" type="button">🎯 看照片猜</button>
@@ -104,6 +105,24 @@
         <span id="footprint-stat"></span>
         <button id="btn-export-passport" class="pill-btn" type="button">💾 导出旅行护照 JSON 备份</button>
       </div>
+    </section>
+
+    <!-- TAB 2.5: GEO RECORDS -->
+    <section id="panel-records" class="panel">
+      <div class="filter-box">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+          <div>
+            <strong style="font-size:1.05rem;">🏆 中国与世界地理之最（16 项对比尺）</strong>
+            <div style="font-size:0.82rem;color:var(--muted);margin-top:0.15rem;">把冷冰冰的面积、海拔变成 3–6 岁秒懂的生活对比尺，点卡片即可打开该地 9 字段完整图鉴！</div>
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+            <button class="pill-btn active" data-rec-scope="all" type="button">全部 16</button>
+            <button class="pill-btn" data-rec-scope="china" type="button">🇨🇳 中国之最 8</button>
+            <button class="pill-btn" data-rec-scope="world" type="button">🌍 世界之最 8</button>
+          </div>
+        </div>
+      </div>
+      <div id="records-grid" class="card-grid"></div>
     </section>
 
     <!-- TAB 3: EARTH CLOCK -->

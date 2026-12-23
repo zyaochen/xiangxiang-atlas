@@ -6,10 +6,11 @@
   if (!DATA || !Array.isArray(DATA.places)) return;
 
   const PLACES = DATA.places;
+  const RECORDS = DATA.records || [];
   const SVG_ASSETS = DATA.svgAssets || [];
   const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
 
-  const CACHE_NAME = "xiangxiang-atlas-v2";
+  const CACHE_NAME = "xiangxiang-atlas-v3";
   const PROFILE_KEY = "xiangxiang_atlas_profile_v1";
   const IDB_NAME = "xiangxiang_atlas_photos_v1";
   const IDB_STORE = "place_photos";
@@ -1131,8 +1132,49 @@
     renderPrintPreview();
   });
 
+  // ---------- Geo Records (16 China & World Superlatives) ----------
+  let recScope = "all";
+  function renderRecords() {
+    const grid = document.getElementById("records-grid");
+    if (!grid || !RECORDS.length) return;
+    const list = recScope === "all" ? RECORDS : RECORDS.filter((r) => r.scope === recScope);
+    grid.innerHTML = list
+      .map((r) => {
+        const place = BY_ID[r.place_id];
+        const photo = place ? place.photo : "";
+        return `<article class="entry-card" data-rec-pid="${esc(r.place_id)}" style="text-align:left;cursor:pointer;">
+          ${photo ? `<div class="entry-thumb-wrap"><img class="entry-thumb" src="${esc(photo)}" alt="${esc(r.title)}" loading="lazy"><span class="code-badge">${esc(r.badge)}</span></div>` : ""}
+          <div class="entry-body">
+            <div class="entry-title-row"><div class="entry-name">${esc(r.title)}</div></div>
+            <div class="entry-en">📏 ${esc(r.metric)}</div>
+            <div class="entry-snippet" style="margin-top:0.35rem;"><strong>👶 秒懂对比尺：</strong>${esc(r.kid_scale)}</div>
+            <div style="font-size:0.8rem;color:var(--muted);margin-top:0.35rem;line-height:1.55;">✨ ${esc(r.fact)}</div>
+            <div class="entry-tags" style="margin-top:0.45rem;">
+              <span class="mini-tag">📖 点我看完整地标详情 →</span>
+            </div>
+          </div>
+        </article>`;
+      })
+      .join("");
+    grid.querySelectorAll("[data-rec-pid]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const pid = el.dataset.recPid;
+        if (BY_ID[pid]) openDetailModal(pid);
+      });
+    });
+  }
+  document.querySelectorAll("[data-rec-scope]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      recScope = btn.dataset.recScope;
+      document.querySelectorAll("[data-rec-scope]").forEach((b) => b.classList.toggle("active", b === btn));
+      playChime("tap");
+      renderRecords();
+    });
+  });
+
   // ---------- Boot ----------
   renderExplore();
   renderRegionChips();
+  renderRecords();
   renderPrintPreview();
 })();

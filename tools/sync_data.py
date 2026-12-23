@@ -8,6 +8,11 @@ import json
 import sys
 from pathlib import Path
 
+from atlas_depth import (
+    GEO_RECORDS,
+    render_ch01_atlas_guide,
+    render_ch11_passport,
+)
 from places_enrich import template_enrichment
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -311,8 +316,8 @@ def render_outputs() -> dict[Path, str]:
 
     outputs: dict[Path, str] = {
         BOOK_DIR / "README.md": render_readme(places),
-        BOOK_DIR / "01-how-to-travel-with-kids.md": render_ch01(),
-        BOOK_DIR / "11-world-clock-and-passport.md": render_ch11(),
+        BOOK_DIR / "01-how-to-travel-with-kids.md": render_ch01_atlas_guide(),
+        BOOK_DIR / "11-world-clock-and-passport.md": render_ch11_passport(),
     }
 
     for fname, code, stage, title, scope, regions, svg_name in CHAPTER_SPEC:
@@ -359,8 +364,9 @@ def render_outputs() -> dict[Path, str]:
         pg_places.append(item)
 
     payload = {
-        "version": "2.0",
+        "version": "3.0",
         "places": pg_places,
+        "records": GEO_RECORDS,
         "svgAssets": svg_assets,
     }
     outputs[PG_DIR / "data.js"] = (
