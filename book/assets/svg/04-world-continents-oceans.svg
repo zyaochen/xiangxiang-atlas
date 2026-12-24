@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" width="860" height="490" role="img" aria-label="04-world-continents-oceans">
-  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
-  <rect x="0" y="0" width="860" height="490" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient><radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%"><stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="490" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>
+  <rect x="1" y="1" width="858" height="488" rx="19" fill="url(#sunWashFine)"/>
+  <rect x="10" y="10" width="840" height="470" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>
   <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">地球的七大洲与四大洋</text>
   <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">地球表面约 71% 是蓝色海洋，29% 是七块大大的陆地拼图</text>
   <rect x="30" y="84" width="800" height="360" rx="18" fill="url(#oceanWash)" stroke="#38BDF8" stroke-width="1.8"/>
