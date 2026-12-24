@@ -67,10 +67,10 @@
           <summary>🎛️ 更多筛选与想想设置（年龄段 · 大洲片区 · 地区标签） ▾</summary>
           <div class="kid-bar" aria-label="想想的专属设置">
             <div class="kid-bar-group">
-              <strong>讲解年龄：</strong>
-              <button class="age-pill active" data-age="age3" type="button">3 岁 · 指着看</button>
-              <button class="age-pill" data-age="age4" type="button">4 岁 · 为什么</button>
-              <button class="age-pill" data-age="age5" type="button">5–6 岁 · 小科学家</button>
+              <strong>学龄阶段：</strong>
+              <button class="age-pill active" data-age="age3" type="button">🌱 小班（3–4岁）</button>
+              <button class="age-pill" data-age="age4" type="button">🌼 中班（4–5岁）</button>
+              <button class="age-pill" data-age="age5" type="button">🚀 大班（5–6岁）</button>
             </div>
           </div>
           <div class="filter-row" style="margin-top:0.5rem;">
@@ -136,6 +136,21 @@
           为什么家里吃晚饭时，澳大利亚的小朋友已经在睡觉？因为地球每 24 小时自转一圈，面朝太阳是白天，背对太阳是黑夜！
         </p>
         <div id="clock-grid" class="card-grid" style="grid-template-columns:repeat(auto-fill,minmax(238px,1fr));"></div>
+      </div>
+      <div class="game-card" style="max-width:860px;margin-top:1rem;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.55rem;">
+          <h2 style="margin:0;font-size:1.15rem;">🕐 大班数学衔接：整点 / 半点认钟表小挑战</h2>
+          <button id="btn-clock-quiz-next" class="primary-btn" type="button">下一个时间 →</button>
+        </div>
+        <p style="margin:0.35rem 0 0.7rem;font-size:0.84rem;color:var(--muted);">短红针指小时、长蓝针指分钟（指 12 是整点、指 6 是半点）：帮想想读出表盘时间吧！</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:center;">
+          <div id="clock-quiz-svg"></div>
+          <div style="flex:1 1 260px;">
+            <div id="clock-quiz-cue" class="age-box highlight" style="margin-bottom:0.65rem;"></div>
+            <div id="clock-quiz-opts" class="game-options"></div>
+            <div id="clock-quiz-fb" style="margin-top:0.65rem;font-size:0.88rem;font-weight:700;"></div>
+          </div>
+        </div>
       </div>
     </section>
 
