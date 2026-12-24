@@ -105,13 +105,25 @@ CHAPTER_SPEC = [
 ]
 
 
+def _clean_sister_link(raw: str, self_repo: str = "xiangxiang-atlas") -> str:
+    """Drop self-referential links back to this pavilion."""
+    if not raw:
+        return ""
+    kept = [
+        part.strip()
+        for part in raw.split("｜")
+        if part.strip() and f"/{self_repo}/" not in part
+    ]
+    return " ｜ ".join(kept)
+
+
 def _qa_block(qa: dict) -> str:
     opts = qa.get("options") or []
     if len(opts) != 3:
         return ""
     ans_idx = qa.get("answer", 0)
     letters = ["A", "B", "C"]
-    lines = [f'\n??? tip "亲子小问答：{qa.get("q", "")}"']
+    lines = [f'\n??? tip "🎯 亲子小问答：{qa.get("q", "")}"']
     options_str = " ｜ ".join(f"{letters[i]}. {o}" for i, o in enumerate(opts))
     lines.append(f"    选项：{options_str}\n")
     correct = opts[ans_idx]
@@ -122,17 +134,17 @@ def _qa_block(qa: dict) -> str:
 
 
 def _chapter_index_table(sub: list[dict], manifest: dict) -> str:
-    """章头词条速查表（编号 / 词条 / 地区 / 地标 / 美食）。"""
+    """章头词条速查表（默认折叠，编号 / 词条 / 地区 / 地标 / 美食）。"""
     if not sub:
         return ""
     rows = [
-        f"## 本卷词条速查表（共 {len(sub)} 处）\n",
-        "| 编号 | 词条 | 地区 · 省会/中心 | 代表地标 | 代表美食 |",
-        "|---|---|---|---|---|",
+        f'??? info "📋 本卷目的地速查表（共 {len(sub)} 处，点此展开）"\n',
+        "    | 编号 | 词条 | 地区 · 省会/中心 | 代表地标 | 代表美食 |",
+        "    |---|---|---|---|---|",
     ]
     for p in sub:
         rows.append(
-            f"| {p['code']} | **{p['name']}**（{p['pinyin']}） | {p['region']} · {p['hub']} | {p['landmark']} | {p['food']} |"
+            f"    | {p['code']} | **{p['name']}**（{p['pinyin']}） | {p['region']} · {p['hub']} | {p['landmark']} | {p['food']} |"
         )
     return "\n".join(rows) + "\n\n---\n"
 
@@ -165,9 +177,9 @@ def _chapter_tail(sub: list[dict]) -> str:
     return (
         "---\n\n"
         "## 🌙 章末睡前 3 分钟\n\n"
-        + _qa_block(qa1).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 1')
+        + _qa_block(qa1).replace('??? tip "🎯 亲子小问答', '??? tip "🎯 章末亲子问答 1')
         + "\n\n"
-        + _qa_block(qa2).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 2')
+        + _qa_block(qa2).replace('??? tip "🎯 亲子小问答', '??? tip "🎯 章末亲子问答 2')
         + f"\n\n{hands_on}\n\n"
         f"### 安静读 1 分钟\n\n"
         f"合上书之前，让爸爸妈妈和孩子各自闭上眼睛 20 秒——回想今天读到的最有画面感的一处地方，"
@@ -181,7 +193,6 @@ def render_place_block(
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Open License")
     en = template_enrichment(p)
-    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
     looks = en.get("lookalikes") or []
     if looks and places_by_id:
         names = [places_by_id.get(x, {}).get("name", x) for x in looks]
@@ -203,6 +214,24 @@ def render_place_block(
             )
         else:
             looks_str = "（本章内同类对照待补全）"
+    ext_lines = [
+        f"- **代表地标与风景**：{p['landmark']}",
+        f"- **🌏 实地氛围**：{en['habitat']}",
+        f"- **📜 时代背景**：{en['era_background']}",
+        f"- **✨ 哇！冷知识**：{p['fun_fact']}",
+        "- **🔍 放大镜 3 个特征**：",
+        *[f"    - {x}" for x in en.get("magnifier_3", [])],
+        f"- **🎵 诗与歌谣**：{en['poem_or_song']}",
+        f"- **🐾 联动《自然大百科》**：{p['animal_name']}",
+        f"- **🛡️ 安全与文明旅行提醒**：{en['safety_tip']}",
+        f"- **👀 同类对照**：{looks_str}",
+    ]
+    sister = _clean_sister_link(en.get("sister_link", ""))
+    if sister:
+        ext_lines.append(f"- **📚 姐妹馆互链**：{sister}")
+    ext_lines.append(f"- *实拍图源：{author}（{lic}）*")
+    ext_body = "\n".join(f"    {line}" for line in ext_lines)
+
     return f"""## {p["code"]} · {p["name"]}（{p["pinyin"]} · {p["en"]}）
 
 <div class="enc-card" markdown="1">
@@ -215,25 +244,15 @@ def render_place_block(
 
 ![{p["name"]} · {p["landmark"]}](assets/photos/{p["id"]}.webp)
 
-> **🌏 实地氛围**：{en["habitat"]}
-> **📜 时代背景**：{en["era_background"]}
-
-- **代表地标与风景**：{p["landmark"]}
 - **👶 3 岁指着看**：{p["age3"]}
 - **🤔 4 岁为什么**：{p["age4"]}
 - **🔬 5–6 岁小科学家**：{p["age5"]}
-- **✨ 哇！冷知识**：{p["fun_fact"]}
-- **🔍 放大镜 3 个特征**：
-{mag_lines}
-- **🎵 诗与歌谣**：{en["poem_or_song"]}
 - **🎨 亲子手工**：{en["hands_on"]}
-- **🤝 本地打招呼**：💬 {p["greeting"]}
-- **🐾 联动《自然大百科》**：{p["animal_name"]}
-- **🛡️ 安全与文明旅行提醒**：{en["safety_tip"]}
-- **👀 同类对照**：{looks_str}
-- **📚 姐妹馆互链**：{en["sister_link"]}
-- *实拍图源：{author}（{lic}）*
 </div>
+
+??? note "📖 给妈妈的延伸 · 地理背景、歌谣与安全"
+
+{ext_body}
 {_qa_block(en.get("parent_qa", {}))}
 """
 
