@@ -1,42 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" role="img" aria-label="07-world-greetings-ring">
-  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
-  <rect x="0" y="0" width="860" height="480" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient><radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%"><stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="480" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>
+  <rect x="1" y="1" width="858" height="478" rx="19" fill="url(#sunWashFine)"/>
+  <rect x="10" y="10" width="840" height="460" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>
   <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">用 12 种语言向世界微笑说「你好」</text>
   <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">微笑是全人类通用的语言，再加上一句当地问候，走到哪都能交到好朋友</text>
-  <rect x="36.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <rect x="38.5" y="97.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.5"/>
+  <path d="M48.0,95.4 H272.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="52.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">中国·普通话</text>
   <text x="52.0" y="146.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#9A3412" text-anchor="start">你好 (Nǐ hǎo)</text>
-  <rect x="306.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="308.5" y="97.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="306.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M318.0,95.4 H542.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="322.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">中国·西藏</text>
   <text x="322.0" y="146.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#78350F" text-anchor="start">扎西德勒</text>
-  <rect x="576.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <rect x="578.5" y="97.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="576.0" y="94.0" width="248.0" height="70.0" rx="12" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.5"/>
+  <path d="M588.0,95.4 H812.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="592.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">中国·粤语</text>
   <text x="592.0" y="146.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#9A3412" text-anchor="start">雷猴 (Néih hóu)</text>
-  <rect x="36.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="38.5" y="183.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M48.0,181.4 H272.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="52.0" y="208.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">英语国家</text>
   <text x="52.0" y="232.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E" text-anchor="start">Hello!</text>
-  <rect x="306.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <rect x="308.5" y="183.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="306.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.5"/>
+  <path d="M318.0,181.4 H542.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="322.0" y="208.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">法国</text>
   <text x="322.0" y="232.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#4C1D95" text-anchor="start">Bonjour (邦儒)</text>
-  <rect x="576.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="578.5" y="183.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="576.0" y="180.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M588.0,181.4 H812.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="592.0" y="208.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">西班牙/拉美</text>
   <text x="592.0" y="232.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#78350F" text-anchor="start">¡Hola! (欧拉)</text>
-  <rect x="36.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <rect x="38.5" y="269.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.5"/>
+  <path d="M48.0,267.4 H272.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="52.0" y="294.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">日本</text>
   <text x="52.0" y="318.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#065F46" text-anchor="start">Konnichiwa (空尼奇瓦)</text>
-  <rect x="306.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="308.5" y="269.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="306.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M318.0,267.4 H542.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="322.0" y="294.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">韩国</text>
   <text x="322.0" y="318.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E" text-anchor="start">Annyeong (安宁)</text>
-  <rect x="576.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <rect x="578.5" y="269.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="576.0" y="266.0" width="248.0" height="70.0" rx="12" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.5"/>
+  <path d="M588.0,267.4 H812.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="592.0" y="294.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">泰国</text>
   <text x="592.0" y="318.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#065F46" text-anchor="start">Sawasdee (萨瓦迪卡)</text>
-  <rect x="36.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="38.5" y="355.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M48.0,353.4 H272.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="52.0" y="380.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">肯尼亚</text>
   <text x="52.0" y="404.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#78350F" text-anchor="start">Jambo (江波)</text>
-  <rect x="306.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="308.5" y="355.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="306.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M318.0,353.4 H542.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="322.0" y="380.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">新西兰毛利</text>
   <text x="322.0" y="404.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E" text-anchor="start">Kia ora (奇亚奥拉)</text>
-  <rect x="576.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <rect x="578.5" y="355.5" width="248.0" height="70.0" rx="12" fill="#3B5B73" opacity="0.09"/>
+  <rect x="576.0" y="352.0" width="248.0" height="70.0" rx="12" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.5"/>
+  <path d="M588.0,353.4 H812.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="592.0" y="380.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5D6475" text-anchor="start">斐济</text>
   <text x="592.0" y="404.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#4C1D95" text-anchor="start">Bula (布拉)</text>
   <text x="430.0" y="462.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">打开游乐场「💬 世界你好发音墙」，点一下就能听慢速语音跟读！</text>

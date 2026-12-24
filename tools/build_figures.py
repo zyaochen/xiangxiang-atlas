@@ -46,7 +46,11 @@ class AtlasCanvas:
         self.defs = [
             (
                 '<linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1">'
-                '<stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient>'
+                '<stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient>'
+            ),
+            (
+                '<radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%">'
+                '<stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient>'
             ),
             (
                 '<linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1">'
@@ -54,7 +58,13 @@ class AtlasCanvas:
             ),
         ]
         self.elems.append(
-            f'<rect x="0" y="0" width="{w}" height="{h}" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>'
+            f'<rect x="0" y="0" width="{w}" height="{h}" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>'
+        )
+        self.elems.append(
+            f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="19" fill="url(#sunWashFine)"/>'
+        )
+        self.elems.append(
+            f'<rect x="10" y="10" width="{w - 20}" height="{h - 20}" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>'
         )
         if title:
             self.text(
@@ -79,8 +89,14 @@ class AtlasCanvas:
     ) -> None:
         bg, bd, _ = TONES[tone]
         self.elems.append(
+            f'<rect x="{x + 2.5:.1f}" y="{y + 3.5:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" fill="#3B5B73" opacity="0.09"/>'
+        )
+        self.elems.append(
             f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" '
-            f'fill="{bg}" stroke="{bd}" stroke-width="1.6"/>'
+            f'fill="{bg}" stroke="{bd}" stroke-width="1.5"/>'
+        )
+        self.elems.append(
+            f'<path d="M{x + rx:.1f},{y + 1.4:.1f} H{x + w - rx:.1f}" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>'
         )
 
     def pill(

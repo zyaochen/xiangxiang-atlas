@@ -83,24 +83,83 @@
     }
   }
 
-  // ---------- Speech ----------
-  function speakText(text, lang = "zh-CN", rate = 0.9, onEnd = null) {
+  // ---------- Gentle Neural Voice + Smart Speech Engine ----------
+  let voicePlayer = null;
+  let cachedVoices = [];
+  let speakSeq = 0;
+  function refreshVoices() {
+    if (!("speechSynthesis" in window)) return;
+    try { cachedVoices = window.speechSynthesis.getVoices() || []; } catch (_) { cachedVoices = []; }
+  }
+  if ("speechSynthesis" in window) {
+    refreshVoices();
+    try { window.speechSynthesis.addEventListener("voiceschanged", refreshVoices); } catch (_) {}
+  }
+  function pickGentleVoice(lang) {
+    if (!cachedVoices.length) refreshVoices();
+    const pref = (lang || "zh-CN").toLowerCase().slice(0, 2);
+    const pool = cachedVoices.filter((v) => (v.lang || "").toLowerCase().startsWith(pref));
+    if (!pool.length) return null;
+    const ranks = pref === "zh"
+      ? [/xiaoxiao/i, /yunxi/i, /tingting.*enhanced|tingting.*premium/i, /ting-?ting/i, /siri/i, /google.*普通话|google.*中文/i]
+      : [/jenny/i, /aria/i, /samantha.*enhanced|samantha/i, /siri/i, /google us english/i];
+    for (const rx of ranks) {
+      const hit = pool.find((v) => rx.test(v.name || ""));
+      if (hit) return hit;
+    }
+    return pool.find((v) => !/compact|novelty|bad|boing|albert/i.test(v.name || "")) || pool[0];
+  }
+  function playVoiceClip(stem, onEnd = null) {
+    stopAllAudio();
+    try {
+      voicePlayer = new Audio(`./audio/voice/${stem}.mp3`);
+      voicePlayer.volume = 0.92;
+      if (onEnd) { voicePlayer.onended = onEnd; voicePlayer.onerror = onEnd; }
+      voicePlayer.play().catch(() => { if (onEnd) onEnd(); });
+    } catch (_) { if (onEnd) onEnd(); }
+  }
+  function splitChunks(text) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return [];
+    const parts = clean.split(/(?<=[。！？!?；;\n])/).map((s) => s.trim()).filter(Boolean);
+    const out = [];
+    for (const p of parts) {
+      if (p.length <= 85) out.push(p);
+      else for (let i = 0; i < p.length; i += 80) out.push(p.slice(i, i + 80));
+    }
+    return out.length ? out : [clean];
+  }
+  function speakText(text, lang = "zh-CN", rate = 0.88, onEnd = null) {
+    stopAllAudio();
     if (!("speechSynthesis" in window)) {
       if (onEnd) onEnd();
       return;
     }
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang;
-    u.rate = rate;
-    u.pitch = 1.04;
-    if (onEnd) {
-      u.onend = onEnd;
-      u.onerror = onEnd;
-    }
-    window.speechSynthesis.speak(u);
+    const chunks = splitChunks(text);
+    if (!chunks.length) { if (onEnd) onEnd(); return; }
+    const seq = ++speakSeq;
+    const chosen = pickGentleVoice(lang);
+    let idx = 0;
+    const next = () => {
+      if (seq !== speakSeq) return;
+      if (idx >= chunks.length) { if (onEnd) onEnd(); return; }
+      const u = new SpeechSynthesisUtterance(chunks[idx++]);
+      u.lang = lang;
+      if (chosen) u.voice = chosen;
+      u.rate = rate;
+      u.pitch = 1.0;
+      u.onend = next;
+      u.onerror = next;
+      window.speechSynthesis.speak(u);
+    };
+    next();
   }
   function stopAllAudio() {
+    speakSeq += 1;
+    if (voicePlayer) {
+      try { voicePlayer.pause(); voicePlayer.currentTime = 0; } catch (_) {}
+      voicePlayer = null;
+    }
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   }
 
@@ -1228,10 +1287,12 @@
           b.classList.add("correct");
           if (fbEl) fbEl.textContent = `🎉 读对啦！就是 ${r.label}，大班认钟表太厉害啦！`;
           playChime("win");
+          playVoiceClip(`clock_${clockQuizIdx % CLOCK_ROUNDS.length}`);
         } else {
           b.classList.add("wrong");
           if (fbEl) fbEl.textContent = "💡 小提示：先看短红针指向数字几，再看长蓝针指向 12（整点）还是 6（半点）！";
           playChime("tap");
+          playVoiceClip("try_again");
         }
       });
       optEl.appendChild(b);

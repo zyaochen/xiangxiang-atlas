@@ -1,25 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" width="860" height="490" role="img" aria-label="00-atlas-overview">
-  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
-  <rect x="0" y="0" width="860" height="490" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient><radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%"><stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="490" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>
+  <rect x="1" y="1" width="858" height="488" rx="19" fill="url(#sunWashFine)"/>
+  <rect x="10" y="10" width="840" height="470" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>
   <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">想想的世界地图与中国游历馆 · 全景路线</text>
   <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">从家门口出发 → 走遍中国 34 省 → 飞跃七大洲四大洋</text>
-  <rect x="36.0" y="92.0" width="380.0" height="112.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <rect x="38.5" y="95.5" width="380.0" height="112.0" rx="14" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="92.0" width="380.0" height="112.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.5"/>
+  <path d="M50.0,93.4 H402.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="56.0" y="126.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#9A3412" text-anchor="start">一、中国 34 省全游历</text>
   <text x="56.0" y="154.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#2B2D3C" text-anchor="start">华北·东北·华东·华中·华南·西南·西北</text>
   <text x="56.0" y="180.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="start">故宫长城 · 熊猫竹林 · 西湖荷花 · 椰林雪山</text>
-  <rect x="444.0" y="92.0" width="380.0" height="112.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="446.5" y="95.5" width="380.0" height="112.0" rx="14" fill="#3B5B73" opacity="0.09"/>
+  <rect x="444.0" y="92.0" width="380.0" height="112.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M458.0,93.4 H810.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="464.0" y="126.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#0C4A6E" text-anchor="start">二、七大洲 48 国奇观</text>
   <text x="464.0" y="154.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#2B2D3C" text-anchor="start">亚洲·欧洲·非洲·南北美洲·大洋洲·南北极</text>
   <text x="464.0" y="180.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="start">金字塔 · 埃菲尔铁塔 · 马赛马拉 · 帝企鹅冰原</text>
-  <rect x="36.0" y="224.0" width="380.0" height="112.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="38.5" y="227.5" width="380.0" height="112.0" rx="14" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="224.0" width="380.0" height="112.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M50.0,225.4 H402.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="56.0" y="258.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#78350F" text-anchor="start">三、地球昼夜与交通尺</text>
   <text x="56.0" y="286.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#2B2D3C" text-anchor="start">为什么纽约黑夜时北京正是大白天？</text>
   <text x="56.0" y="312.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="start">步行 · 高铁 350km/h · 民航客机 850km/h</text>
-  <rect x="444.0" y="224.0" width="380.0" height="112.0" rx="14" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <rect x="446.5" y="227.5" width="380.0" height="112.0" rx="14" fill="#3B5B73" opacity="0.09"/>
+  <rect x="444.0" y="224.0" width="380.0" height="112.0" rx="14" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.5"/>
+  <path d="M458.0,225.4 H810.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="464.0" y="258.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#065F46" text-anchor="start">四、世界你好与动物老家</text>
   <text x="464.0" y="286.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#2B2D3C" text-anchor="start">用 20+ 种语言温柔打招呼 · 联动大百科</text>
   <text x="464.0" y="312.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="start">四川熊猫 · 澳洲袋鼠 · 肯尼亚长颈鹿 · 北极熊</text>
-  <rect x="36.0" y="356.0" width="788.0" height="92.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <rect x="38.5" y="359.5" width="788.0" height="92.0" rx="14" fill="#3B5B73" opacity="0.09"/>
+  <rect x="36.0" y="356.0" width="788.0" height="92.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.5"/>
+  <path d="M50.0,357.4 H810.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="430.0" y="390.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#4C1D95" text-anchor="middle">可点亮的中国 34 省 + 七大洲旅行足迹护照（纯本机零上传）</text>
   <text x="430.0" y="422.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#2B2D3C" text-anchor="middle">82 张开放许可高清实拍地标 + 10 幅手绘地理图解 + 实时世界时钟 + A4 环球护照打印</text>
   <text x="430.0" y="472.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">献给想想妈妈和想想 · 世界很大，我们牵着手一步一步慢慢看</text>
