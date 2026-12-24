@@ -1172,9 +1172,80 @@
     });
   });
 
+  // ---------- K3 Math Link: Analog Clock Quiz (Hour & Half-Hour) ----------
+  const CLOCK_ROUNDS = [
+    { h: 7, m: 0, label: "7:00（7 点整）", cue: "🌅 早上起床洗脸刷牙啦！看看小闹钟现在是几点？", opts: ["7:00（7 点整）", "7:30（7 点半）", "8:00（8 点整）", "12:00（12 点整）"] },
+    { h: 8, m: 30, label: "8:30（8 点半）", cue: "🎒 背上小书包高高兴兴进幼儿园啦！", opts: ["8:30（8 点半）", "8:00（8 点整）", "6:30（6 点半）", "9:30（9 点半）"] },
+    { h: 12, m: 0, label: "12:00（12 点整）", cue: "🍚 阳光正暖，短针和长针一起指向 12，吃午饭时间到！", opts: ["12:00（12 点整）", "6:00（6 点整）", "12:30（12 点半）", "3:00（3 点整）"] },
+    { h: 3, m: 30, label: "3:30（3 点半）", cue: "🏊 下午游泳和户外跳绳时间到！长蓝针指在 6 上面哦！", opts: ["3:30（3 点半）", "3:00（3 点整）", "6:00（6 点整）", "4:30（4 点半）"] },
+    { h: 6, m: 0, label: "6:00（6 点整）", cue: "🍲 傍晚一家人围桌吃香喷喷的晚饭！", opts: ["6:00（6 点整）", "6:30（6 点半）", "12:00（12 点整）", "5:00（5 点整）"] },
+    { h: 8, m: 0, label: "8:00（8 点整）", cue: "📖 钻进被窝听爸爸妈妈讲睡前绘本故事啦！", opts: ["8:00（8 点整）", "8:30（8 点半）", "9:00（9 点整）", "7:00（7 点整）"] },
+  ];
+  let clockQuizIdx = 0;
+  let clockQuizSolved = false;
+
+  function buildClockSvg(h, m) {
+    const hAngle = ((h % 12) + m / 60) * 30;
+    const mAngle = m * 6;
+    let nums = "";
+    for (let i = 1; i <= 12; i++) {
+      const a = (i * 30 - 90) * (Math.PI / 180);
+      const x = 90 + Math.cos(a) * 62;
+      const y = 95 + Math.sin(a) * 62;
+      nums += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="13" font-weight="800" fill="#1e293b">${i}</text>`;
+    }
+    return `<svg width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="时钟表盘">
+      <circle cx="90" cy="90" r="82" fill="#FFFDF7" stroke="#1D6FA5" stroke-width="5"/>
+      <circle cx="90" cy="90" r="76" fill="none" stroke="#DBEAFE" stroke-width="2" stroke-dasharray="4 4"/>
+      ${nums}
+      <line x1="90" y1="90" x2="90" y2="46" stroke="#C85A32" stroke-width="6" stroke-linecap="round" transform="rotate(${hAngle} 90 90)"/>
+      <line x1="90" y1="90" x2="90" y2="28" stroke="#1D6FA5" stroke-width="4" stroke-linecap="round" transform="rotate(${mAngle} 90 90)"/>
+      <circle cx="90" cy="90" r="6" fill="#1e293b"/>
+    </svg>`;
+  }
+
+  function renderClockQuiz() {
+    const svgEl = document.getElementById("clock-quiz-svg");
+    const cueEl = document.getElementById("clock-quiz-cue");
+    const optEl = document.getElementById("clock-quiz-opts");
+    const fbEl = document.getElementById("clock-quiz-fb");
+    if (!svgEl || !optEl) return;
+    clockQuizSolved = false;
+    const r = CLOCK_ROUNDS[clockQuizIdx % CLOCK_ROUNDS.length];
+    svgEl.innerHTML = buildClockSvg(r.h, r.m);
+    if (cueEl) cueEl.textContent = r.cue;
+    if (fbEl) fbEl.textContent = "";
+    optEl.innerHTML = "";
+    [...r.opts].sort(() => Math.random() - 0.5).forEach((opt) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "game-opt";
+      b.textContent = opt;
+      b.addEventListener("click", () => {
+        if (clockQuizSolved) return;
+        if (opt === r.label) {
+          clockQuizSolved = true;
+          b.classList.add("correct");
+          if (fbEl) fbEl.textContent = `🎉 读对啦！就是 ${r.label}，大班认钟表太厉害啦！`;
+          playChime("win");
+        } else {
+          b.classList.add("wrong");
+          if (fbEl) fbEl.textContent = "💡 小提示：先看短红针指向数字几，再看长蓝针指向 12（整点）还是 6（半点）！";
+          playChime("tap");
+        }
+      });
+      optEl.appendChild(b);
+    });
+  }
+  document.getElementById("btn-clock-quiz-next")?.addEventListener("click", () => {
+    clockQuizIdx += 1;
+    renderClockQuiz();
+  });
+
   // ---------- Boot ----------
   renderExplore();
   renderRegionChips();
   renderRecords();
+  renderClockQuiz();
   renderPrintPreview();
 })();
