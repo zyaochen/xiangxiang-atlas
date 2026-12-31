@@ -1,6 +1,6 @@
 /* Dual-cache Service Worker for 想想的世界地图游历馆
    SHELL_CACHE refreshes on deploy; MEDIA_CACHE persists downloaded photos/SVGs/audio across updates. */
-const SHELL_CACHE = "xiangxiang-atlas-shell-v7";
+const SHELL_CACHE = "xiangxiang-atlas-shell-v8";
 const MEDIA_CACHE = "xiangxiang-atlas-media-v1";
 
 const CORE_ASSETS = [
@@ -54,6 +54,8 @@ self.addEventListener("fetch", (event) => {
     url.pathname.includes("/assets/svg/") ||
     url.pathname.includes("/assets/icons/") ||
     url.pathname.includes("/playground/audio/") ||
+    url.pathname.includes("/audio/") ||
+    url.pathname.includes("/chunks/") ||
     url.pathname.includes("/assets/audio/");
 
   if (isMedia) {
