@@ -10,7 +10,8 @@
   const SVG_ASSETS = DATA.svgAssets || [];
   const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
 
-  const CACHE_NAME = "xiangxiang-atlas-v3";
+  const SHELL_CACHE = "xiangxiang-atlas-shell-v7";
+  const MEDIA_CACHE = "xiangxiang-atlas-media-v1";
   const PROFILE_KEY = "xiangxiang_atlas_profile_v1";
   const IDB_NAME = "xiangxiang_atlas_photos_v1";
   const IDB_STORE = "place_photos";
@@ -254,6 +255,7 @@
   const THEMES = ["day", "sepia", "night"];
   const THEME_LABELS = { day: "☀️ 暖纸", sepia: "📜 暖杏护眼", night: "🌙 柔和暗夜" };
   function currentTheme() {
+    if (window.XXCore) return window.XXCore.getShared().theme;
     if (profile.theme_mode && THEMES.includes(profile.theme_mode)) return profile.theme_mode;
     return profile.night_mode ? "night" : "day";
   }
@@ -269,6 +271,7 @@
     profile.theme_mode = next;
     profile.night_mode = next === "night";
     saveProfile();
+    if (window.XXCore) window.XXCore.setShared({ theme: next });
     applyTheme();
   });
   applyTheme();
@@ -277,16 +280,19 @@
   const FONTS = ["md", "lg", "xl"];
   const FONT_LABELS = { md: "A 标准字", lg: "A+ 大字", xl: "A++ 特大字" };
   function applyFont() {
-    const sz = FONTS.includes(profile.font_size) ? profile.font_size : "md";
+    const raw = window.XXCore ? window.XXCore.getShared().font : profile.font_size;
+    const sz = FONTS.includes(raw) ? raw : "md";
     document.body.classList.toggle("font-lg", sz === "lg");
     document.body.classList.toggle("font-xl", sz === "xl");
     if (btnFont) btnFont.textContent = FONT_LABELS[sz];
   }
   if (btnFont) {
     btnFont.addEventListener("click", () => {
-      const idx = FONTS.indexOf(FONTS.includes(profile.font_size) ? profile.font_size : "md");
+      const cur = window.XXCore ? window.XXCore.getShared().font : profile.font_size;
+      const idx = FONTS.indexOf(FONTS.includes(cur) ? cur : "md");
       profile.font_size = FONTS[(idx + 1) % FONTS.length];
       saveProfile();
+      if (window.XXCore) window.XXCore.setShared({ font: profile.font_size });
       applyFont();
     });
   }
@@ -331,73 +337,47 @@
     });
   })();
 
-  // Gentle 15-min eye-rest reminder
-  (function scheduleEyeRest() {
-    window.setTimeout(function showRest() {
-      if (document.querySelector(".xx-eye-banner")) return;
-      const el = document.createElement("div");
-      el.className = "xx-eye-banner";
-      el.innerHTML =
-        '<span>🌿 <strong>护眼小提醒</strong>：已经环游世界 15 分钟啦！抱想想看看窗外远处 20 秒，或去「🖨️ A4 打印中心」打出来贴在墙上慢慢看吧。</span>' +
-        '<button type="button" class="pill-btn">休息好了，继续</button>';
-      el.querySelector("button").addEventListener("click", () => {
-        el.remove();
-        scheduleEyeRest();
-      });
-      document.body.appendChild(el);
-    }, 15 * 60 * 1000);
-  })();
+  // Cross-museum cumulative 15-min eye-rest reminder
+  if (window.XXCore) {
+    window.XXCore.startEyeTimer({
+      pillContainer: document.querySelector(".topbar-actions"),
+      tip: "抱想想看看窗外远处 20 秒，或去「🖨️ A4 打印中心」打出来贴在墙上慢慢看吧。",
+    });
+  }
 
-  // 1-Click full offline pack
+  // 1-Click full offline pack (dual-cache: shell + persistent media)
   const btnOffline = document.getElementById("btn-offline-pack");
   let offlineBusy = false;
   btnOffline.addEventListener("click", async () => {
     if (offlineBusy) return;
-    if (!("caches" in window)) {
-      btnOffline.textContent = "⚠️ 当前环境不支持离线缓存";
-      return;
-    }
     offlineBusy = true;
-    const urls = [
+    const shellUrls = [
       "./",
       "./index.html",
       "./style.css",
+      "./xx_core.css",
+      "./xx_core.js",
       "./data.js",
       "./app.js",
       "./manifest.json",
       "./icons/icon-192.png",
       "./icons/apple-touch-icon.png",
+    ];
+    const mediaUrls = [
       ...PLACES.map((p) => p.photo),
       ...SVG_ASSETS,
     ];
-    const unique = [...new Set(urls)];
-    let done = 0;
     try {
-      const cache = await caches.open(CACHE_NAME);
-      const batchSize = 8;
-      for (let i = 0; i < unique.length; i += batchSize) {
-        const batch = unique.slice(i, i + batchSize);
-        await Promise.all(
-          batch.map(async (u) => {
-            try {
-              const hit = await cache.match(u);
-              if (!hit) {
-                const res = await fetch(u);
-                if (res.ok) await cache.put(u, res);
-              }
-            } catch {
-              // Skip transient single-file error
-            } finally {
-              done += 1;
-            }
-          })
-        );
-        btnOffline.textContent = `📥 缓存中 ${done}/${unique.length}`;
+      if (window.XXCore) {
+        await window.XXCore.downloadOfflinePack({
+          shellCacheName: SHELL_CACHE,
+          mediaCacheName: MEDIA_CACHE,
+          shellUrls,
+          mediaUrls,
+          button: btnOffline,
+          onDone: () => playChime("win"),
+        });
       }
-      playChime("win");
-      btnOffline.textContent = `✓ 世界地图离线就绪（${unique.length} 项）`;
-    } catch {
-      btnOffline.textContent = "📥 重试下载离线包";
     } finally {
       offlineBusy = false;
     }
@@ -1309,4 +1289,21 @@
   renderRecords();
   renderClockQuiz();
   renderPrintPreview();
+
+  if (window.XXCore) {
+    window.XXCore.initKidMode({ container: document.querySelector(".topbar-actions") });
+    const dl = window.XXCore.parseDeepLink();
+    if (dl.tab && document.querySelector(`.tab-btn[data-tab="${dl.tab}"]`)) {
+      switchTab(dl.tab);
+    }
+    if (dl.id && BY_ID[dl.id]) {
+      openDetailModal(dl.id);
+    }
+  }
+
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
 })();
