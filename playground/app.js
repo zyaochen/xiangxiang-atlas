@@ -10,7 +10,7 @@
   const SVG_ASSETS = DATA.svgAssets || [];
   const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
 
-  const SHELL_CACHE = "xiangxiang-atlas-shell-v10";
+  const SHELL_CACHE = "xiangxiang-atlas-shell-v11";
   const MEDIA_CACHE = "xiangxiang-atlas-media-v1";
   const PROFILE_KEY = "xiangxiang_atlas_profile_v1";
   const IDB_NAME = "xiangxiang_atlas_photos_v1";
