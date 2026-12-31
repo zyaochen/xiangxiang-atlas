@@ -1,6 +1,6 @@
 /* Dual-cache Service Worker for 想想的世界地图游历馆
    SHELL_CACHE refreshes on deploy; MEDIA_CACHE persists downloaded photos/SVGs/audio across updates. */
-const SHELL_CACHE = "xiangxiang-atlas-shell-v10";
+const SHELL_CACHE = "xiangxiang-atlas-shell-v11";
 const MEDIA_CACHE = "xiangxiang-atlas-media-v1";
 
 const CORE_ASSETS = [
